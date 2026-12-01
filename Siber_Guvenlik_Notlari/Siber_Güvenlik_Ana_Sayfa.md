@@ -29,6 +29,7 @@ tags:
 | Ağ trafiği analizi | [Ağ Trafiği Analizi](A%C4%9F_Trafi%C4%9Fi_Analizi/00_A%C4%9F_Trafi%C4%9Fi_Analizi_%C4%B0ndeks.md) |
 | Ağ tarama | [Nmap ile Ağ Tarama](Nmap_ile_A%C4%9F_Tarama/00_Nmap_ile_A%C4%9F_Tarama_%C4%B0ndeks.md) |
 | Sömürü çerçevesi | [Metasploit Framework](Metasploit_Framework/00_Metasploit_Framework_%C4%B0ndeks.md) |
+| Lab çözümleri | [Lab Çözümleri](Lab_%C3%87%C3%B6z%C3%BCmleri/00_Lab_%C3%87%C3%B6z%C3%BCmleri_%C4%B0ndeks.md) |
 
 ```mermaid
 flowchart LR
