@@ -17,7 +17,7 @@ tags:
 
 # Domain Name System (DNS)
 
-> ◀ [İstemci ve Sunucu Modeli](02_%C4%B0stemci_ve_Sunucu_Modeli.md) · 📚 [İndeks](00_Modern_Web_%C4%B0ndeks.md)
+> ◀ [İstemci ve Sunucu Modeli](02_%C4%B0stemci_ve_Sunucu_Modeli.md) · 📚 [İndeks](00_Modern_Web_%C4%B0ndeks.md) · [Hypertext Transfer Protocol (HTTP)](04_Hypertext_Transfer_Protocol_HTTP.md) ▶
 
 ## 📌 DNS Nedir?
 **Alan Adı Sistemi (DNS)**, kullanıcıları web sitelerine, hizmetlere ve kaynaklara bağlamada temel rol oynayan, İnternet altyapısının kritik bir bileşenidir.
