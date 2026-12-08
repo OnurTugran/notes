@@ -18,7 +18,7 @@ tags:
 
 # Frontend ve Backend
 
-> ◀ [Hypertext Transfer Protocol (HTTP)](04_Hypertext_Transfer_Protocol_HTTP.md) · 📚 [İndeks](00_Modern_Web_%C4%B0ndeks.md)
+> ◀ [Hypertext Transfer Protocol (HTTP)](04_Hypertext_Transfer_Protocol_HTTP.md) · 📚 [İndeks](00_Modern_Web_%C4%B0ndeks.md) · [Application Programming Interface (API)](06_Application_Programming_Interface_API.md) ▶
 
 ## 📌 Genel Bakış
 **Web geliştirme**, internet üzerindeki sitelerin ve uygulamaların oluşturulması ve yönetilmesi sürecidir. İki ana bileşene ayrılır:

@@ -26,3 +26,4 @@ tags:
 | [Domain Name System (DNS)](03_Domain_Name_System_DNS.md) | Tarihçe (hosts.txt, RFC 882/883), alan adı ve TLD, DNS kayıtları, sunucu türleri, çözümleme süreci |
 | [Hypertext Transfer Protocol (HTTP)](04_Hypertext_Transfer_Protocol_HTTP.md) | Tarihçe, HTTPS ve TLS handshake, istek (method, başlık, gövde), yanıt ve durum kodları, adım adım akış |
 | [Frontend ve Backend](05_Frontend_ve_Backend.md) | HTML/CSS/JS örneği, React/Angular/Vue, Go (Fiber/Echo), Node.js, Django/Flask, Rails, PHP/Laravel, geliştirme süreci |
+| [Application Programming Interface (API)](06_Application_Programming_Interface_API.md) | REST (CRUD), SOAP, GraphQL, WebSocket; örnek API'ler; API güvenliği (OAuth, anahtar, rate limiting) |
