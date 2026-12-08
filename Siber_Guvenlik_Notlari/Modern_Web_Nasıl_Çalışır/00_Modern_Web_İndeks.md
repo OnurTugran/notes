@@ -30,3 +30,4 @@ tags:
 | [Veri Tabanı Sunucusu](07_Veri_Taban%C4%B1_Sunucusu.md) | DBMS, ACID, SQL (MySQL/PostgreSQL/Oracle/MSSQL), NoSQL (MongoDB/Cassandra/Redis), varsayılan portlar, SQL vs NoSQL |
 | [Web Sunucusu](08_Web_Sunucusu.md) | Apache (VirtualHost, .htaccess), Nginx (ters proxy), IIS (appcmd), Tomcat (connector), istek-yanıt döngüsü, güvenlik ve performans |
 | [Güvenlik ve Performans](09_G%C3%BCvenlik_ve_Performans.md) | WAF ve DDoS, load balancer, connection pooling, CDN, caching, log sunucusu (ELK/Splunk), mail sunucusu, session servisi (Redis/JWT), yedekleme |
+| [Bulut Mimarisi](10_Bulut_Mimarisi.md) | IaaS/PaaS/SaaS, kamu/özel/hibrit bulut, Docker, Kubernetes, mikroservisler, DevOps ve CI/CD |

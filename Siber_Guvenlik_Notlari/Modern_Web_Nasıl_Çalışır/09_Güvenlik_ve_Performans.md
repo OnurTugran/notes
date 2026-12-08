@@ -21,7 +21,7 @@ tags:
 
 # Güvenlik ve Performans
 
-> ◀ [Web Sunucusu](08_Web_Sunucusu.md) · 📚 [İndeks](00_Modern_Web_%C4%B0ndeks.md)
+> ◀ [Web Sunucusu](08_Web_Sunucusu.md) · 📚 [İndeks](00_Modern_Web_%C4%B0ndeks.md) · [Bulut Mimarisi](10_Bulut_Mimarisi.md) ▶
 
 ## 📌 Giriş
 Modern web uygulamalarının **iki temel önceliği**: **güvenlik** ve **performans**. İkisi de kullanıcı deneyimini doğrudan etkiler ve uygulamanın başarısı için kritiktir.
