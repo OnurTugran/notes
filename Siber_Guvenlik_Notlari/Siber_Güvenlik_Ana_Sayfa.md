@@ -20,6 +20,7 @@ tags:
 | Yapay zeka / LLM güvenliği | [Yapay Zeka Güvenliği (10 bölüm)](Yapay_Zeka_G%C3%BCvenli%C4%9Fi/00%20-%20Yapay%20zeka.md) |
 | Açık kaynak istihbaratı | [OSINT](OSINT/00_OSINT_%C4%B0ndeks.md) |
 | Kablosuz ağlar | [Wi-Fi Hackleme](Wi-Fi%20Hackleme/00_Wi-Fi_Hackleme_%C4%B0ndex.md) |
+| Web temelleri | [Modern Web Nasıl Çalışır?](Modern_Web_Nas%C4%B1l_%C3%87al%C4%B1%C5%9F%C4%B1r/00_Modern_Web_%C4%B0ndeks.md) |
 | Web zafiyetleri | [Web Hacking / SQL Injection](Web_Hack%C4%B1ng/00_Web_Hacking_Index.md) |
 | CMS | [WordPress Pentest](WordPress/00_WordPress_%C4%B0ndeks.md) |
 | Yetki yükseltme | [Yetki Yükseltme](Yetki%20Y%C3%BCkseltme/00_Yetki_Y%C3%BCkseltme.md) |
