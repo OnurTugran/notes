@@ -21,7 +21,7 @@ tags:
 
 # Veri Tabanı Sunucusu
 
-> ◀ [Application Programming Interface (API)](06_Application_Programming_Interface_API.md) · 📚 [İndeks](00_Modern_Web_%C4%B0ndeks.md)
+> ◀ [Application Programming Interface (API)](06_Application_Programming_Interface_API.md) · 📚 [İndeks](00_Modern_Web_%C4%B0ndeks.md) · [Web Sunucusu](08_Web_Sunucusu.md) ▶
 
 ## 📌 Veri Tabanı Sunucusu Nedir?
 **Veri tabanı sunucusu**, **veri tabanı yönetim sistemlerini (DBMS)** barındıran ve kullanıcılara/uygulamalara şu hizmetleri sağlayan sunucudur:
