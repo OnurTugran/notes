@@ -19,7 +19,7 @@ tags:
 
 # Hypertext Transfer Protocol (HTTP)
 
-> ◀ [Domain Name System (DNS)](03_Domain_Name_System_DNS.md) · 📚 [İndeks](00_Modern_Web_%C4%B0ndeks.md)
+> ◀ [Domain Name System (DNS)](03_Domain_Name_System_DNS.md) · 📚 [İndeks](00_Modern_Web_%C4%B0ndeks.md) · [Frontend ve Backend](05_Frontend_ve_Backend.md) ▶
 
 ## 📌 HTTP Nedir?
 **HTTP**, internet üzerinde bilgi alışverişinin temelini oluşturan bir protokoldür. Web sayfalarının ve diğer medya türlerinin **transferi** için tasarlanmıştır.

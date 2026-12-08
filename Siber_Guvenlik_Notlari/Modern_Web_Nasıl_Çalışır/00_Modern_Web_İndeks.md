@@ -25,3 +25,4 @@ tags:
 | [İstemci ve Sunucu Modeli](02_%C4%B0stemci_ve_Sunucu_Modeli.md) | İstemci, sunucu (Apache/Nginx/IIS), HTTP/HTTPS iletişimi, GET akışı, dinamik içerik |
 | [Domain Name System (DNS)](03_Domain_Name_System_DNS.md) | Tarihçe (hosts.txt, RFC 882/883), alan adı ve TLD, DNS kayıtları, sunucu türleri, çözümleme süreci |
 | [Hypertext Transfer Protocol (HTTP)](04_Hypertext_Transfer_Protocol_HTTP.md) | Tarihçe, HTTPS ve TLS handshake, istek (method, başlık, gövde), yanıt ve durum kodları, adım adım akış |
+| [Frontend ve Backend](05_Frontend_ve_Backend.md) | HTML/CSS/JS örneği, React/Angular/Vue, Go (Fiber/Echo), Node.js, Django/Flask, Rails, PHP/Laravel, geliştirme süreci |
