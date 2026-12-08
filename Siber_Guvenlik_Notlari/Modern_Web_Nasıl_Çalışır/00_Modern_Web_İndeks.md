@@ -22,3 +22,4 @@ tags:
 | Not | İçerik |
 |---|---|
 | [Giriş](01_Giri%C5%9F.md) | WWW, Internet (ARPANET), Internet ve Web farkı, web sitesi, modern web |
+| [İstemci ve Sunucu Modeli](02_%C4%B0stemci_ve_Sunucu_Modeli.md) | İstemci, sunucu (Apache/Nginx/IIS), HTTP/HTTPS iletişimi, GET akışı, dinamik içerik |

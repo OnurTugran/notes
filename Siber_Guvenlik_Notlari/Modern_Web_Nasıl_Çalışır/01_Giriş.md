@@ -15,7 +15,7 @@ tags:
 
 # Giriş
 
-> 📚 [İndeks](00_Modern_Web_%C4%B0ndeks.md)
+> 📚 [İndeks](00_Modern_Web_%C4%B0ndeks.md) · [İstemci ve Sunucu Modeli](02_%C4%B0stemci_ve_Sunucu_Modeli.md) ▶
 
 ## 🌐 World Wide Web (WWW)
 World Wide Web (WWW) veya kısaca **Web**, 1989 yılında **Tim Berners-Lee** tarafından İsviçre'deki **CERN** laboratuvarlarında bir bilgi paylaşım sistemi olarak tasarlandı.
