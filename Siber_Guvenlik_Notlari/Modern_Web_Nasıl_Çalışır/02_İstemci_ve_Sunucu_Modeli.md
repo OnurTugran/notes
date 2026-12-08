@@ -16,7 +16,7 @@ tags:
 
 # İstemci ve Sunucu Modeli
 
-> ◀ [Giriş](01_Giri%C5%9F.md) · 📚 [İndeks](00_Modern_Web_%C4%B0ndeks.md)
+> ◀ [Giriş](01_Giri%C5%9F.md) · 📚 [İndeks](00_Modern_Web_%C4%B0ndeks.md) · [Domain Name System (DNS)](03_Domain_Name_System_DNS.md) ▶
 
 ## 📌 Model Nedir?
 Web'in temelini oluşturan **istemci (client) – sunucu (server)** modeli, internet üzerindeki bilgi alışverişinin nasıl gerçekleştiğini açıklar:
