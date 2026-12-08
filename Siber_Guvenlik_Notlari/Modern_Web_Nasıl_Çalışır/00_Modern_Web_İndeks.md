@@ -21,3 +21,4 @@ tags:
 
 | Not | İçerik |
 |---|---|
+| [Giriş](01_Giri%C5%9F.md) | WWW, Internet (ARPANET), Internet ve Web farkı, web sitesi, modern web |
