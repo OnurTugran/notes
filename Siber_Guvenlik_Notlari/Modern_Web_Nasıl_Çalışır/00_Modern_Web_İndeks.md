@@ -29,3 +29,4 @@ tags:
 | [Application Programming Interface (API)](06_Application_Programming_Interface_API.md) | REST (CRUD), SOAP, GraphQL, WebSocket; örnek API'ler; API güvenliği (OAuth, anahtar, rate limiting) |
 | [Veri Tabanı Sunucusu](07_Veri_Taban%C4%B1_Sunucusu.md) | DBMS, ACID, SQL (MySQL/PostgreSQL/Oracle/MSSQL), NoSQL (MongoDB/Cassandra/Redis), varsayılan portlar, SQL vs NoSQL |
 | [Web Sunucusu](08_Web_Sunucusu.md) | Apache (VirtualHost, .htaccess), Nginx (ters proxy), IIS (appcmd), Tomcat (connector), istek-yanıt döngüsü, güvenlik ve performans |
+| [Güvenlik ve Performans](09_G%C3%BCvenlik_ve_Performans.md) | WAF ve DDoS, load balancer, connection pooling, CDN, caching, log sunucusu (ELK/Splunk), mail sunucusu, session servisi (Redis/JWT), yedekleme |

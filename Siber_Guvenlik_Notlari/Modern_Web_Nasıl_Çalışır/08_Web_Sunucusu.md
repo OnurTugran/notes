@@ -18,7 +18,7 @@ tags:
 
 # Web Sunucusu
 
-> ◀ [Veri Tabanı Sunucusu](07_Veri_Taban%C4%B1_Sunucusu.md) · 📚 [İndeks](00_Modern_Web_%C4%B0ndeks.md)
+> ◀ [Veri Tabanı Sunucusu](07_Veri_Taban%C4%B1_Sunucusu.md) · 📚 [İndeks](00_Modern_Web_%C4%B0ndeks.md) · [Güvenlik ve Performans](09_G%C3%BCvenlik_ve_Performans.md) ▶
 
 ## 📌 Web Sunucusu Nedir?
 **Web sunucusu**, kullanıcıların web tarayıcılarıyla erişebileceği web sayfalarını ve diğer içerikleri **barındıran** ve **dağıtan** bir sunucu türüdür. İnternetin temel taşlarından biridir.
