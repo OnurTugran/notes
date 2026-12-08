@@ -18,7 +18,7 @@ tags:
 
 # Application Programming Interface (API)
 
-> ◀ [Frontend ve Backend](05_Frontend_ve_Backend.md) · 📚 [İndeks](00_Modern_Web_%C4%B0ndeks.md)
+> ◀ [Frontend ve Backend](05_Frontend_ve_Backend.md) · 📚 [İndeks](00_Modern_Web_%C4%B0ndeks.md) · [Veri Tabanı Sunucusu](07_Veri_Taban%C4%B1_Sunucusu.md) ▶
 
 ## 📌 API Nedir?
 **API (Application Programming Interface)**, yazılımlar arasında **iletişim kurmak** için kullanılan bir arayüzdür.

@@ -27,3 +27,4 @@ tags:
 | [Hypertext Transfer Protocol (HTTP)](04_Hypertext_Transfer_Protocol_HTTP.md) | Tarihçe, HTTPS ve TLS handshake, istek (method, başlık, gövde), yanıt ve durum kodları, adım adım akış |
 | [Frontend ve Backend](05_Frontend_ve_Backend.md) | HTML/CSS/JS örneği, React/Angular/Vue, Go (Fiber/Echo), Node.js, Django/Flask, Rails, PHP/Laravel, geliştirme süreci |
 | [Application Programming Interface (API)](06_Application_Programming_Interface_API.md) | REST (CRUD), SOAP, GraphQL, WebSocket; örnek API'ler; API güvenliği (OAuth, anahtar, rate limiting) |
+| [Veri Tabanı Sunucusu](07_Veri_Taban%C4%B1_Sunucusu.md) | DBMS, ACID, SQL (MySQL/PostgreSQL/Oracle/MSSQL), NoSQL (MongoDB/Cassandra/Redis), varsayılan portlar, SQL vs NoSQL |
