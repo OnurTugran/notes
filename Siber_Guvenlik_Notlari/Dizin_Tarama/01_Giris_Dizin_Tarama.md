@@ -23,7 +23,7 @@ tags:
 
 # Giriş: Dizin Tarama, İçerik Keşfi ve Fuzzing
 
-> 📚 [İndeks](00_Dizin_Tarama_Indeks.md)
+> 📚 [İndeks](00_Dizin_Tarama_Indeks.md) · [Manuel Keşif](02_Manuel_Kesif.md) ▶
 
 Dizin tarama, sızma testi süreçlerinde önemli veriler sunabilir; bir sisteme erişim sağlamanın yolu buradan geçiyor bile olabilir. Güvenlik uzmanlarının web uygulamalarında **gizli veya unutulmuş dosyaları, dizinleri ve zafiyet içeren konfigürasyon hatalarını** keşfetmesini sağlar. Çoğu zaman ihlal edilebilir noktaları belirlemek için **ilk adımlardan biridir.**
 

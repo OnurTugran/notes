@@ -28,3 +28,4 @@ tags:
 | Not | İçerik |
 |---|---|
 | [Giriş: Dizin Tarama, İçerik Keşfi ve Fuzzing](01_Giris_Dizin_Tarama.md) | Temel kavramlar, wordlist (SecLists), thread sayısı, gobuster / ffuf / dirb / feroxbuster |
+| [Manuel Keşif](02_Manuel_Kesif.md) | robots.txt, sitemap.xml |
