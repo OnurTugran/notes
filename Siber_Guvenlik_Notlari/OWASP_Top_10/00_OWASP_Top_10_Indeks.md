@@ -30,6 +30,7 @@ tags:
 | [A01: Broken Access Control](02_A01_Broken_Access_Control.md) | IDOR, tenant isolation, SSRF'in A01'e dahil olması, test yaklaşımı, savunma kontrolleri |
 | [A02: Security Misconfiguration](03_A02_Security_Misconfiguration.md) | Debug modu, default hesaplar, security header'lar, IaC, hardening |
 | [A03: Software Supply Chain Failures](04_A03_Software_Supply_Chain_Failures.md) | Dependency, CI/CD, SBOM, artifact imzalama, tedarik zinciri riskleri |
+| [A04: Cryptographic Failures](05_A04_Cryptographic_Failures.md) | Password hashing, TLS, key yönetimi, veri sınıflandırması |
 
 ## 2025 Kategorileri (eklendikçe bağlanacak)
 
@@ -38,7 +39,7 @@ tags:
 | A01 | [Broken Access Control](02_A01_Broken_Access_Control.md) |
 | A02 | [Security Misconfiguration](03_A02_Security_Misconfiguration.md) |
 | A03 | [Software Supply Chain Failures](04_A03_Software_Supply_Chain_Failures.md) |
-| A04 | Cryptographic Failures |
+| A04 | [Cryptographic Failures](05_A04_Cryptographic_Failures.md) |
 | A05 | Injection |
 | A06 | Insecure Design |
 | A07 | Authentication Failures |

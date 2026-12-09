@@ -17,7 +17,7 @@ tags:
 
 # A03:2025 Software Supply Chain Failures
 
-> ◀ [A02:2025 Security Misconfiguration](03_A02_Security_Misconfiguration.md) · 📚 [İndeks](00_OWASP_Top_10_Indeks.md)
+> ◀ [A02:2025 Security Misconfiguration](03_A02_Security_Misconfiguration.md) · 📚 [İndeks](00_OWASP_Top_10_Indeks.md) · [A04:2025 Cryptographic Failures](05_A04_Cryptographic_Failures.md) ▶
 
 2025 sürümünün **en önemli genişlemelerinden biridir**. OWASP'ın A03 sayfasına göre risk yalnızca "vulnerable component" kullanımından ibaret değildir; şunları da kapsar:
 
