@@ -19,7 +19,7 @@ tags:
 
 # A07:2025 Authentication Failures
 
-> ◀ [A06:2025 Insecure Design](07_A06_Insecure_Design.md) · 📚 [İndeks](00_OWASP_Top_10_Indeks.md)
+> ◀ [A06:2025 Insecure Design](07_A06_Insecure_Design.md) · 📚 [İndeks](00_OWASP_Top_10_Indeks.md) · [A08:2025 Software or Data Integrity Failures](09_A08_Software_or_Data_Integrity_Failures.md) ▶
 
 Sistemin **geçersiz veya yanlış kullanıcıyı meşru kullanıcı gibi kabul etmesine** neden olan kimlik doğrulama hatalarını kapsar. [OWASP A07](https://owasp.org/Top10/2025/A07_2025-Authentication_Failures/) sayfasına göre kategori şunları içerir:
 - Credential stuffing

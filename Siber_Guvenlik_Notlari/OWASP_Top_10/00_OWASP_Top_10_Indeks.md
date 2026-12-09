@@ -34,8 +34,11 @@ tags:
 | [A05: Injection](06_A05_Injection.md)                                           | SQL, command injection, XSS, parametreli sorgu, output encoding                         |
 | [A06: Insecure Design](07_A06_Insecure_Design.md)                               | İş mantığı, threat modeling, abuse case, state machine                                  |
 | [A07: Authentication Failures](08_A07_Authentication_Failures.md)               | Credential stuffing, username enumeration, session fixation, MFA                        |
+| [A08: Software or Data Integrity Failures](09_A08_Software_or_Data_Integrity_Failures.md) | Insecure deserialization, client-side state, SRI, imza doğrulama |
+| [A09: Security Logging and Alerting Failures](10_A09_Security_Logging_and_Alerting_Failures.md) | Güvenlik logu, log injection, alerting, audit trail |
+| [A10: Mishandling of Exceptional Conditions](11_A10_Mishandling_of_Exceptional_Conditions.md) | Fail open / fail closed, verbose hata, transaction rollback, exception handling |
 
-## 2025 Kategorileri (eklendikçe bağlanacak)
+## 2025 Kategorileri
 
 | Kod | Kategori |
 |---|---|
@@ -46,6 +49,6 @@ tags:
 | A05 | [Injection](06_A05_Injection.md) |
 | A06 | [Insecure Design](07_A06_Insecure_Design.md) |
 | A07 | [Authentication Failures](08_A07_Authentication_Failures.md) |
-| A08 | Software or Data Integrity Failures |
-| A09 | Security Logging and Alerting Failures |
-| A10 | Mishandling of Exceptional Conditions |
+| A08 | [Software or Data Integrity Failures](09_A08_Software_or_Data_Integrity_Failures.md) |
+| A09 | [Security Logging and Alerting Failures](10_A09_Security_Logging_and_Alerting_Failures.md) |
+| A10 | [Mishandling of Exceptional Conditions](11_A10_Mishandling_of_Exceptional_Conditions.md) |
