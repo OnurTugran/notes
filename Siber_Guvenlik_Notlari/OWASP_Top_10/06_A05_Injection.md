@@ -18,7 +18,7 @@ tags:
 
 # A05:2025 Injection
 
-> ◀ [A04:2025 Cryptographic Failures](05_A04_Cryptographic_Failures.md) · 📚 [İndeks](00_OWASP_Top_10_Indeks.md)
+> ◀ [A04:2025 Cryptographic Failures](05_A04_Cryptographic_Failures.md) · 📚 [İndeks](00_OWASP_Top_10_Indeks.md) · [A06:2025 Insecure Design](07_A06_Insecure_Design.md) ▶
 
 Güvenilmeyen girdinin bir **interpreter** tarafından komut, sorgu veya aktif içerik olarak çalıştırılmasıdır. [OWASP A05](https://owasp.org/Top10/2025/A05_2025-Injection/) sayfası şu türleri bu kategori altında ele alır: SQL, NoSQL, OS command, ORM, LDAP, Expression Language ve XSS.
 
