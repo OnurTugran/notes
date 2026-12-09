@@ -17,7 +17,7 @@ tags:
 
 # Manuel Keşif
 
-> ◀ [Giriş: Dizin Tarama, İçerik Keşfi ve Fuzzing](01_Giris_Dizin_Tarama.md) · 📚 [İndeks](00_Dizin_Tarama_Indeks.md)
+> ◀ [Giriş: Dizin Tarama, İçerik Keşfi ve Fuzzing](01_Giris_Dizin_Tarama.md) · 📚 [İndeks](00_Dizin_Tarama_Indeks.md) · [Gobuster](03_Gobuster.md) ▶
 
 Otomatik araçlarla dosya/dizin taramasına başlamadan önce yaygın olarak kullanılan bazı dosyaları **manuel olarak** da kontrol edebiliriz.
 
