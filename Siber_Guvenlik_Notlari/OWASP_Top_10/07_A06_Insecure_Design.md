@@ -18,7 +18,7 @@ tags:
 
 # A06:2025 Insecure Design
 
-> ◀ [A05:2025 Injection](06_A05_Injection.md) · 📚 [İndeks](00_OWASP_Top_10_Indeks.md)
+> ◀ [A05:2025 Injection](06_A05_Injection.md) · 📚 [İndeks](00_OWASP_Top_10_Indeks.md) · [A07:2025 Authentication Failures](08_A07_Authentication_Failures.md) ▶
 
 Güvenlik kontrolünün **tasarım aşamasında hiç düşünülmemesi veya yanlış tasarlanmasıdır**. [OWASP A06](https://owasp.org/Top10/2025/A06_2025-Insecure_Design/) sayfası bu kategoriyi implementation bug'dan ayırır: güvensiz tasarım, **kusursuz kodlansa bile** güvenli olmayan bir akış üretir.
 
