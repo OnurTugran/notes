@@ -16,7 +16,7 @@ tags:
 
 # A04:2025 Cryptographic Failures
 
-> ◀ [A03:2025 Software Supply Chain Failures](04_A03_Software_Supply_Chain_Failures.md) · 📚 [İndeks](00_OWASP_Top_10_Indeks.md)
+> ◀ [A03:2025 Software Supply Chain Failures](04_A03_Software_Supply_Chain_Failures.md) · 📚 [İndeks](00_OWASP_Top_10_Indeks.md) · [A05:2025 Injection](06_A05_Injection.md) ▶
 
 Hassas verinin **eksik, zayıf veya yanlış cryptography** ile korunmasıdır. [OWASP A04](https://owasp.org/Top10/2025/A04_2025-Cryptographic_Failures/) sayfası bu kategorinin hassas veri ifşasına veya sistem compromise'a yol açabileceğini vurgular.
 
