@@ -1,0 +1,47 @@
+---
+title: "OWASP Top 10 (İndeks)"
+ana-not: "[[Siber_Güvenlik_Ana_Sayfa]]"
+tarih: 2026-12-09
+aliases:
+  - OWASP Top 10
+  - OWASP
+tags:
+  - siber-guvenlik
+  - owasp
+  - web-hacking
+  - moc
+---
+
+# OWASP Top 10
+
+> 📚 [Ana Sayfa](../Siber_G%C3%BCvenlik_Ana_Sayfa.md)
+
+> [!NOTE]
+> **Bu klasör**
+> OWASP Top 10:2025 kategorileri, her biri ayrı bölümde: risk, kök neden, örnek HTTP davranışı, test kanıtları ve savunma kontrolleri.
+
+> [!WARNING]
+> **Yasal uyarı**
+> Yalnızca izinli laboratuvar ve hedeflerde uygula.
+
+| Not | İçerik |
+|---|---|
+| [Giriş: OWASP ve Top 10](01_Giris_OWASP_Top_10.md) | OWASP nedir, Top 10 geçmişi, 2025 listesi ve değişiklikler, temel kavramlar |
+| [A01: Broken Access Control](02_A01_Broken_Access_Control.md) | IDOR, tenant isolation, SSRF'in A01'e dahil olması, test yaklaşımı, savunma kontrolleri |
+| [A02: Security Misconfiguration](03_A02_Security_Misconfiguration.md) | Debug modu, default hesaplar, security header'lar, IaC, hardening |
+| [A03: Software Supply Chain Failures](04_A03_Software_Supply_Chain_Failures.md) | Dependency, CI/CD, SBOM, artifact imzalama, tedarik zinciri riskleri |
+
+## 2025 Kategorileri (eklendikçe bağlanacak)
+
+| Kod | Kategori |
+|---|---|
+| A01 | [Broken Access Control](02_A01_Broken_Access_Control.md) |
+| A02 | [Security Misconfiguration](03_A02_Security_Misconfiguration.md) |
+| A03 | [Software Supply Chain Failures](04_A03_Software_Supply_Chain_Failures.md) |
+| A04 | Cryptographic Failures |
+| A05 | Injection |
+| A06 | Insecure Design |
+| A07 | Authentication Failures |
+| A08 | Software or Data Integrity Failures |
+| A09 | Security Logging and Alerting Failures |
+| A10 | Mishandling of Exceptional Conditions |
