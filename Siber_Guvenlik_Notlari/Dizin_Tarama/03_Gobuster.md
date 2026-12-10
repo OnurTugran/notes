@@ -15,7 +15,7 @@ tags:
 
 # Gobuster
 
-> ◀ [Manuel Keşif](02_Manuel_Kesif.md) · 📚 [İndeks](00_Dizin_Tarama_Indeks.md)
+> ◀ [Manuel Keşif](02_Manuel_Kesif.md) · 📚 [İndeks](00_Dizin_Tarama_Indeks.md) · [Feroxbuster](04_Feroxbuster.md) ▶
 
 Siber güvenlik alanında popüler bir araçtır. Web sunucularında **gizli dizinleri, dosyaları ve alt alan adlarını** kaba kuvvet (brute-force) ve sözlük saldırıları yöntemiyle keşfeder. Go ile yazıldığı için hızlı ve verimlidir; komut satırından çalışır.
 
