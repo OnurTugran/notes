@@ -404,3 +404,6 @@ by Ben "epi" Risher 🤓                 ver: 2.10.2
 
 <SNIP>
 ```
+
+---
+> ◀ [Gobuster](03_Gobuster.md) · 📚 [İndeks](00_Dizin_Tarama_Indeks.md) · [Dirb](05_Dirb.md) ▶

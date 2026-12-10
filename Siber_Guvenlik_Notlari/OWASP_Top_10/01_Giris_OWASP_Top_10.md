@@ -180,3 +180,6 @@ Cookie: session=standard_user_session
 > [!TIP]
 > **Sonuç**
 > Kategoriler pratikte birbirinden tamamen izole değildir. Bir bulgunun **birincil kategorisi** olur, ama **ikincil riskleri** de gösterebilir.
+
+---
+> 📚 [İndeks](00_OWASP_Top_10_Indeks.md) · [A01:2025 Broken Access Control](02_A01_Broken_Access_Control.md) ▶

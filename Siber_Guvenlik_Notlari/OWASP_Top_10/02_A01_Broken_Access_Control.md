@@ -147,3 +147,6 @@ Her role ait session ile **aynı endpoint'ler karşılaştırılır**. Özellikl
 - **Actual response**
 - Etkilenen **veri tipi**
 - Önerilen **server-side ownership kontrolü**
+
+---
+> ◀ [Giriş: OWASP ve Top 10](01_Giris_OWASP_Top_10.md) · 📚 [İndeks](00_OWASP_Top_10_Indeks.md) · [A02:2025 Security Misconfiguration](03_A02_Security_Misconfiguration.md) ▶

@@ -143,3 +143,6 @@ Test: Request total_amount değiştirilir, backend sonucu reddeder
 > [!TIP]
 > **Sonuç**
 > Insecure Design bulguları scanner ile kolay bulunmaz. Bu kategori, test uzmanının **iş mantığını, rol modelini ve sistemin beklenen güvenli davranışını** anlamasını gerektirir.
+
+---
+> ◀ [A05:2025 Injection](06_A05_Injection.md) · 📚 [İndeks](00_OWASP_Top_10_Indeks.md) · [A07:2025 Authentication Failures](08_A07_Authentication_Failures.md) ▶

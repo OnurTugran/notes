@@ -174,3 +174,6 @@ feroxbuster -u <url> -w <wordlist>
 | ffuf | Go | `FUZZ` ile esnek fuzzing (dizin, vhost, GET/POST parametresi) |
 | dirb | C | Dahili ~4.600 kelimelik wordlist, basit kullanım |
 | feroxbuster | Rust | Rekürsif tarama, hızlı |
+
+---
+> 📚 [İndeks](00_Dizin_Tarama_Indeks.md) · [Manuel Keşif](02_Manuel_Kesif.md) ▶

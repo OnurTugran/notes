@@ -138,3 +138,6 @@ Login öncesi **bilinen bir session ID'nin login sonrasında da geçerli kalmas�
 > [!TIP]
 > **Sonuç**
 > Authentication güvenliği yalnızca parola karmaşıklığı değildir. Güvenli session yönetimi, recovery akışı, otomasyon koruması ve MFA **birlikte** düşünülmelidir.
+
+---
+> ◀ [A06:2025 Insecure Design](07_A06_Insecure_Design.md) · 📚 [İndeks](00_OWASP_Top_10_Indeks.md) · [A08:2025 Software or Data Integrity Failures](09_A08_Software_or_Data_Integrity_Failures.md) ▶

@@ -133,3 +133,6 @@ Harici script güvenilir kabul edildiğinde, o script'in compromise olması **ku
 > [!TIP]
 > **Sonuç**
 > Bu kategori şu soruyu merkeze alır: **"Veri nereden geldi ve gerçekten değiştirilmediğini nereden biliyoruz?"**
+
+---
+> ◀ [A07:2025 Authentication Failures](08_A07_Authentication_Failures.md) · 📚 [İndeks](00_OWASP_Top_10_Indeks.md) · [A09:2025 Security Logging and Alerting Failures](10_A09_Security_Logging_and_Alerting_Failures.md) ▶

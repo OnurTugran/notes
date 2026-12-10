@@ -281,3 +281,6 @@ ffuf -u "http://172.20.3.144/index.php?key=FUZZ" -w keys.txt -fs <boyut>
 > [!TIP]
 > **Mantık**
 > İlk çalıştırmada her satır aynı `Size` ile geliyorsa o boyut yanlış cevaptır. Onu `-fs` ile filtrelediğinde ekranda yalnızca farklı boyutlu, yani doğru olan değer kalır.
+
+---
+> ◀ [Dirb](05_Dirb.md) · 📚 [İndeks](00_Dizin_Tarama_Indeks.md)

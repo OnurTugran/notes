@@ -136,3 +136,6 @@ Finansal işlemde üç adım olduğunu düşünelim:
 > [!TIP]
 > **Sonuç**
 > Bu kategori "hata olduğunda ne olur?" sorusunu güvenlik sorusu haline getirir. Güvenli sistem yalnızca normal akışta değil, **beklenmeyen durumda da** doğru davranmalıdır.
+
+---
+> ◀ [A09:2025 Security Logging and Alerting Failures](10_A09_Security_Logging_and_Alerting_Failures.md) · 📚 [İndeks](00_OWASP_Top_10_Indeks.md)

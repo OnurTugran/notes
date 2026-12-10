@@ -146,3 +146,6 @@ Security misconfiguration testi şu alanları kapsamalıdır:
 > [!TIP]
 > **Sonuç**
 > Security misconfiguration genellikle "küçük ayar" gibi görünür, ancak saldırgan için **keşif ve yetki genişletme zincirinin ilk adımı** olabilir.
+
+---
+> ◀ [A01:2025 Broken Access Control](02_A01_Broken_Access_Control.md) · 📚 [İndeks](00_OWASP_Top_10_Indeks.md) · [A03:2025 Software Supply Chain Failures](04_A03_Software_Supply_Chain_Failures.md) ▶

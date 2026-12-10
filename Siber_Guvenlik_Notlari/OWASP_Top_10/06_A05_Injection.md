@@ -143,3 +143,6 @@ Tek bir payload yeterli değildir. Girdinin **hangi interpreter'a gittiği** anl
 > [!TIP]
 > **Sonuç**
 > Blacklist tabanlı karakter engelleme tek başına güvenilir değildir. Asıl hedef, verinin interpreter tarafından **yapı olarak yorumlanmasını engellemektir.**
+
+---
+> ◀ [A04:2025 Cryptographic Failures](05_A04_Cryptographic_Failures.md) · 📚 [İndeks](00_OWASP_Top_10_Indeks.md) · [A06:2025 Insecure Design](07_A06_Insecure_Design.md) ▶

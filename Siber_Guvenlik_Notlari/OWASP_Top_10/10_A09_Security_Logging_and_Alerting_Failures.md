@@ -126,3 +126,6 @@ Alert üretmesi gereken davranışlar:
 > [!TIP]
 > **Sonuç**
 > Logging yoksa saldırı görünmezdir. Alerting yoksa görünen saldırı zamanında aksiyona dönüşmez.
+
+---
+> ◀ [A08:2025 Software or Data Integrity Failures](09_A08_Software_or_Data_Integrity_Failures.md) · 📚 [İndeks](00_OWASP_Top_10_Indeks.md) · [A10:2025 Mishandling of Exceptional Conditions](11_A10_Mishandling_of_Exceptional_Conditions.md) ▶

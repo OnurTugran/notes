@@ -141,3 +141,6 @@ Cryptographic failure testinde şu sorular sorulur:
 > [!TIP]
 > **Sonuç**
 > Cryptography hataları çoğu zaman sessizdir. Uygulama çalışıyor gibi görünür, ancak veri çalındığında veya token tahmin edildiğinde gerçek etki ortaya çıkar.
+
+---
+> ◀ [A03:2025 Software Supply Chain Failures](04_A03_Software_Supply_Chain_Failures.md) · 📚 [İndeks](00_OWASP_Top_10_Indeks.md) · [A05:2025 Injection](06_A05_Injection.md) ▶

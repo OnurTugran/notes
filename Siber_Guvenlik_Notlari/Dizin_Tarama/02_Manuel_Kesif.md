@@ -104,3 +104,6 @@ https://target.com/sitemap.xml
 |---|---|---|
 | `robots.txt` | Botların gitmemesi istenen yollar (`Disallow`) | `/admin`, `/private_data`, `/temp` gibi gizli olması istenen yollar |
 | `sitemap.xml` | Sitenin indekslenmesi istenen sayfaları | Unutulmuş veya erişime kapalı sayfalar |
+
+---
+> ◀ [Giriş: Dizin Tarama, İçerik Keşfi ve Fuzzing](01_Giris_Dizin_Tarama.md) · 📚 [İndeks](00_Dizin_Tarama_Indeks.md) · [Gobuster](03_Gobuster.md) ▶

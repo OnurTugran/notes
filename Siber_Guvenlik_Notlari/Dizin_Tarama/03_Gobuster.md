@@ -186,3 +186,6 @@ Yalnız bulunanları görmek için `-v` olmadan:
 ```bash
 gobuster dir -u http://172.20.8.56 -w /root/Desktop/misc/SecLists/Discovery/Web-Content/common.txt --extensions php
 ```
+
+---
+> ◀ [Manuel Keşif](02_Manuel_Kesif.md) · 📚 [İndeks](00_Dizin_Tarama_Indeks.md) · [Feroxbuster](04_Feroxbuster.md) ▶

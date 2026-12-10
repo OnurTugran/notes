@@ -152,3 +152,6 @@ Supply chain testi yalnızca `npm audit` çalıştırmak değildir. İncelenmesi
 > [!TIP]
 > **Sonuç**
 > Bu kategori, web güvenliğinin artık yalnızca HTTP endpoint testi olmadığını gösterir. Uygulama nereden build ediliyor, hangi kod üretime gidiyor ve bu kodun **bütünlüğü nasıl doğrulanıyor** soruları da güvenlik testinin parçasıdır.
+
+---
+> ◀ [A02:2025 Security Misconfiguration](03_A02_Security_Misconfiguration.md) · 📚 [İndeks](00_OWASP_Top_10_Indeks.md) · [A04:2025 Cryptographic Failures](05_A04_Cryptographic_Failures.md) ▶
