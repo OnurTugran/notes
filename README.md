@@ -80,6 +80,29 @@ Obsidian notlarım: otomatik eşitlenen kişisel bilgi tabanı. Aşağıdaki lis
 - [Farklı Bağlamlarda SQL Injection](Siber_Guvenlik_Notlari/Web_Hack%C4%B1ng/01.6_Farkl%C4%B1_Ba%C4%9Flamlarda_SQLi.md)
 - [SQL Injection Temelleri](Siber_Guvenlik_Notlari/Web_Hack%C4%B1ng/01_SQL_Injection_Temelleri.md)
 
+### [OWASP Top 10 (2025)](Siber_Guvenlik_Notlari/OWASP_Top_10/00_OWASP_Top_10_Indeks.md)
+
+- [Giriş: OWASP ve Top 10](Siber_Guvenlik_Notlari/OWASP_Top_10/01_Giris_OWASP_Top_10.md)
+- [A01:2025 Broken Access Control](Siber_Guvenlik_Notlari/OWASP_Top_10/02_A01_Broken_Access_Control.md)
+- [A02:2025 Security Misconfiguration](Siber_Guvenlik_Notlari/OWASP_Top_10/03_A02_Security_Misconfiguration.md)
+- [A03:2025 Software Supply Chain Failures](Siber_Guvenlik_Notlari/OWASP_Top_10/04_A03_Software_Supply_Chain_Failures.md)
+- [A04:2025 Cryptographic Failures](Siber_Guvenlik_Notlari/OWASP_Top_10/05_A04_Cryptographic_Failures.md)
+- [A05:2025 Injection](Siber_Guvenlik_Notlari/OWASP_Top_10/06_A05_Injection.md)
+- [A06:2025 Insecure Design](Siber_Guvenlik_Notlari/OWASP_Top_10/07_A06_Insecure_Design.md)
+- [A07:2025 Authentication Failures](Siber_Guvenlik_Notlari/OWASP_Top_10/08_A07_Authentication_Failures.md)
+- [A08:2025 Software or Data Integrity Failures](Siber_Guvenlik_Notlari/OWASP_Top_10/09_A08_Software_or_Data_Integrity_Failures.md)
+- [A09:2025 Security Logging and Alerting Failures](Siber_Guvenlik_Notlari/OWASP_Top_10/10_A09_Security_Logging_and_Alerting_Failures.md)
+- [A10:2025 Mishandling of Exceptional Conditions](Siber_Guvenlik_Notlari/OWASP_Top_10/11_A10_Mishandling_of_Exceptional_Conditions.md)
+
+### [Dizin Tarama](Siber_Guvenlik_Notlari/Dizin_Tarama/00_Dizin_Tarama_Indeks.md)
+
+- [Giriş: Dizin Tarama, İçerik Keşfi ve Fuzzing](Siber_Guvenlik_Notlari/Dizin_Tarama/01_Giris_Dizin_Tarama.md)
+- [Manuel Keşif](Siber_Guvenlik_Notlari/Dizin_Tarama/02_Manuel_Kesif.md)
+- [Gobuster](Siber_Guvenlik_Notlari/Dizin_Tarama/03_Gobuster.md)
+- [Feroxbuster](Siber_Guvenlik_Notlari/Dizin_Tarama/04_Feroxbuster.md)
+- [Dirb](Siber_Guvenlik_Notlari/Dizin_Tarama/05_Dirb.md)
+- [Ffuf](Siber_Guvenlik_Notlari/Dizin_Tarama/06_Ffuf.md)
+
 ### [WordPress Pentest](Siber_Guvenlik_Notlari/WordPress/00_WordPress_%C4%B0ndeks.md)
 
 - [WordPress Temelleri ve Dosya Yapısı](Siber_Guvenlik_Notlari/WordPress/01_WordPress_Temelleri_ve_Dosya_Yap%C4%B1s%C4%B1.md)
