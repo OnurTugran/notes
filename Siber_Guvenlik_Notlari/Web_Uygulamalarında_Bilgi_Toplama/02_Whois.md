@@ -207,4 +207,4 @@ flowchart LR
 > Whois ve DNS ile bilgi toplamanın OSINT tarafı için: [OSINT: Web Uygulamaları ve DNS ile Bilgi Toplama](../OSINT/06_Web_Uygulamalar%C4%B1_ve_DNS_ile_Bilgi_Toplama.md#whois). DNS kayıtlarının ayrıntısı için: [Domain Name System (DNS)](../Modern_Web_Nas%C4%B1l_%C3%87al%C4%B1%C5%9F%C4%B1r/03_Domain_Name_System_DNS.md)
 
 ---
-> 📚 [İndeks](00_Web_Bilgi_Toplama_%C4%B0ndeks.md) · ⬅️ [Bölüm 1](01_Web_Bilgi_Toplama_Giri%C5%9F.md)
+> 📚 [İndeks](00_Web_Bilgi_Toplama_%C4%B0ndeks.md) · ⬅️ [Bölüm 1](01_Web_Bilgi_Toplama_Giri%C5%9F.md) · ➡️ [Bölüm 3](03_Websitesinde_Kullan%C4%B1lan_Teknolojiler.md)
