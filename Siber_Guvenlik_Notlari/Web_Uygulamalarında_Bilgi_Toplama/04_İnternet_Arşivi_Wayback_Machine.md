@@ -86,4 +86,4 @@ flowchart LR
 ```
 
 ---
-> 📚 [İndeks](00_Web_Bilgi_Toplama_%C4%B0ndeks.md) · ⬅️ [Bölüm 3](03_Websitesinde_Kullan%C4%B1lan_Teknolojiler.md)
+> 📚 [İndeks](00_Web_Bilgi_Toplama_%C4%B0ndeks.md) · ⬅️ [Bölüm 3](03_Websitesinde_Kullan%C4%B1lan_Teknolojiler.md) · ➡️ [Bölüm 5](05_Google_Dorks.md)

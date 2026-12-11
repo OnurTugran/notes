@@ -89,6 +89,7 @@ Obsidian notlarım: otomatik eşitlenen kişisel bilgi tabanı. Aşağıdaki lis
 - [Whois](Siber_Guvenlik_Notlari/Web_Uygulamalar%C4%B1nda_Bilgi_Toplama/02_Whois.md)
 - [Websitesinde Kullanılan Teknolojiler](Siber_Guvenlik_Notlari/Web_Uygulamalar%C4%B1nda_Bilgi_Toplama/03_Websitesinde_Kullan%C4%B1lan_Teknolojiler.md)
 - [İnternet Arşivi - Wayback Machine](Siber_Guvenlik_Notlari/Web_Uygulamalar%C4%B1nda_Bilgi_Toplama/04_%C4%B0nternet_Ar%C5%9Fivi_Wayback_Machine.md)
+- [Google Dorks](Siber_Guvenlik_Notlari/Web_Uygulamalar%C4%B1nda_Bilgi_Toplama/05_Google_Dorks.md)
 
 ### [Web Hacking (SQL Injection)](Siber_Guvenlik_Notlari/Web_Hacking/00_Web_Hacking_Index.md)
 

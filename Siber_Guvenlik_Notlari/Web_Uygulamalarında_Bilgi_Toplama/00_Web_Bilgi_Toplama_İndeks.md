@@ -31,6 +31,7 @@ tags:
 | 2 | [Whois](02_Whois.md) | Whois protokolü, web tabanlı araçlar (ICANN, whois.com, DomainTools), `whois` komutu, IANA → registry → registrar zinciri, bilgilerin yorumlanması, GDPR ve RDAP |
 | 3 | [Websitesinde Kullanılan Teknolojiler](03_Websitesinde_Kullan%C4%B1lan_Teknolojiler.md) | BuiltWith, Wappalyzer, WhatRuns, `curl -I` ile HTTP başlıkları, çerez ve HTML tanımlayıcıları, hata/varsayılan sayfalar, WhatWeb, sayfa kaynağı ve JS dosyalarını inceleme |
 | 4 | [İnternet Arşivi - Wayback Machine](04_%C4%B0nternet_Ar%C5%9Fivi_Wayback_Machine.md) | Wayback Machine nedir, kullanım alanları, arşivde gezinme, CDX arayüzü ile eski adresleri toplama |
+| 5 | [Google Dorks](05_Google_Dorks.md) | Dork nedir, temel operatörler (site, filetype, inurl, intext, intitle), sorgu kombinasyonları, Google Hacking Database (GHDB) |
 
 ## İlgili Notlar
 - Web'in temel yapı taşları (DNS, HTTP, sunucular): [Modern Web Nasıl Çalışır?](../Modern_Web_Nas%C4%B1l_%C3%87al%C4%B1%C5%9F%C4%B1r/00_Modern_Web_%C4%B0ndeks.md)
