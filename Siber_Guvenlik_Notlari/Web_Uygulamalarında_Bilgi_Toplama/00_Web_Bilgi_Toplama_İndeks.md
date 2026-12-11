@@ -28,6 +28,7 @@ tags:
 | Bölüm | Not | İçerik |
 |---|---|---|
 | 1 | [Giriş](01_Web_Bilgi_Toplama_Giri%C5%9F.md) | Bilgi toplamanın amacı, aktif ve pasif bilgi toplama, karşılaştırma, eğitimin kapsamı |
+| 2 | [Whois](02_Whois.md) | Whois protokolü, web tabanlı araçlar (ICANN, whois.com, DomainTools), `whois` komutu, IANA → registry → registrar zinciri, bilgilerin yorumlanması, GDPR ve RDAP |
 
 ## İlgili Notlar
 - Web'in temel yapı taşları (DNS, HTTP, sunucular): [Modern Web Nasıl Çalışır?](../Modern_Web_Nas%C4%B1l_%C3%87al%C4%B1%C5%9F%C4%B1r/00_Modern_Web_%C4%B0ndeks.md)

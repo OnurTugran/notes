@@ -75,4 +75,4 @@ Eğitim boyunca **whois sorguları**, **web sitesi teknolojilerinin tespiti** ve
 > Google dork ile bilgi toplama için ayrıca bkz. [OSINT: Google Dork](../OSINT/04_Google_Dork_ile_Bilgi_Toplama.md)
 
 ---
-> 📚 [İndeks](00_Web_Bilgi_Toplama_%C4%B0ndeks.md)
+> 📚 [İndeks](00_Web_Bilgi_Toplama_%C4%B0ndeks.md) · ➡️ [Bölüm 2](02_Whois.md)
