@@ -83,6 +83,8 @@ Obsidian notlarım: otomatik eşitlenen kişisel bilgi tabanı. Aşağıdaki lis
 - [Güvenlik ve Performans](Siber_Guvenlik_Notlari/Modern_Web_Nas%C4%B1l_%C3%87al%C4%B1%C5%9F%C4%B1r/09_G%C3%BCvenlik_ve_Performans.md)
 - [Bulut Mimarisi](Siber_Guvenlik_Notlari/Modern_Web_Nas%C4%B1l_%C3%87al%C4%B1%C5%9F%C4%B1r/10_Bulut_Mimarisi.md)
 
+### [Web Uygulamalarında Bilgi Toplama](Siber_Guvenlik_Notlari/Web_Uygulamalar%C4%B1nda_Bilgi_Toplama/00_Web_Bilgi_Toplama_%C4%B0ndeks.md)
+
 ### [Web Hacking (SQL Injection)](Siber_Guvenlik_Notlari/Web_Hacking/00_Web_Hacking_Index.md)
 
 - [SQLi UNION Saldırıları](Siber_Guvenlik_Notlari/Web_Hacking/01.1_SQLi_Union.md)
