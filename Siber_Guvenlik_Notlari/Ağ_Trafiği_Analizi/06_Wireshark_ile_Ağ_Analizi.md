@@ -100,7 +100,7 @@ wireshark
 > - Senden çıkan ve sana gelen paketler
 > - Herkese giden **broadcast** ve **multicast** paketleri (ARP "Who has...?", SSDP `NOTIFY`, IGMP, LLMNR gibi)
 >
-> Başka cihazların kendi aralarındaki trafiğini görmek için kartı **monitor moda** almak gerekir. Bkz. [Wi-Fi Çalışma Modları](../Wi-Fi%20Hackleme/05_Wi-Fi_%C3%87al%C4%B1%C5%9Fma_Modlar%C4%B1.md) ve [tcpdump notundaki açıklama](05_tcpdump_Temelleri.md).
+> Başka cihazların kendi aralarındaki trafiğini görmek için kartı **monitor moda** almak gerekir. Bkz. [Wi-Fi Çalışma Modları](../Wi-Fi_Hackleme/05_Wi-Fi_%C3%87al%C4%B1%C5%9Fma_Modlar%C4%B1.md) ve [tcpdump notundaki açıklama](05_tcpdump_Temelleri.md).
 
 ---
 

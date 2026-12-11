@@ -2,7 +2,7 @@
 title: Savunma - Keşif ve Bilgi İfşasının Azaltılması
 bolum: 10
 tarih: 2026-11-19
-ana-not: "[[00 - Yapay zeka]]"
+ana-not: "[[00_Yapay_Zeka_Güvenliği_İndeks]]"
 aliases:
   - Keşif ve Bilgi İfşası Savunması
   - LLM Savunma Teknikleri
@@ -20,11 +20,11 @@ tags:
 
 # Savunma: Keşif ve Bilgi İfşasının Azaltılması
 
-> ◀ [Hassas Bilgi İfşası](09%20-%20Hassas%20Bilgi%20%C4%B0f%C5%9Fas%C4%B1.md) · 📚 [Ana Sayfa (MOC)](00%20-%20Yapay%20zeka.md)
+> ◀ [Hassas Bilgi İfşası](09_Hassas_Bilgi_%C4%B0f%C5%9Fas%C4%B1.md) · 📚 [Ana Sayfa (MOC)](00_Yapay_Zeka_G%C3%BCvenli%C4%9Fi_%C4%B0ndeks.md)
 
 > [!NOTE]
 > **Özet**
-> Bu bölüm, önceki bölümlerde anlatılan **keşif** ([Bölüm 6](06%20-%20Model%20Parmak%20%C4%B0zi%20ve%20Ke%C5%9Fif.md)) ve **bilgi ifşa** ([Bölüm 8](08%20-%20Sistem%20Prompt%20%C3%87%C4%B1karma%20Teknikleri.md), [Bölüm 9](09%20-%20Hassas%20Bilgi%20%C4%B0f%C5%9Fas%C4%B1.md)) saldırılarına karşı **savunma tekniklerini ve mimari kalıpları** toplar. Her saldırıya karşılık gelen bir savunma vardır, ancak LLM davranışı **olasılıksal** olduğu için **hiçbir savunma tek başına yeterli değildir**. Savunma **katmanlı** olmalıdır.
+> Bu bölüm, önceki bölümlerde anlatılan **keşif** ([Bölüm 6](06_Model_Parmak_%C4%B0zi_ve_Ke%C5%9Fif.md)) ve **bilgi ifşa** ([Bölüm 8](08_Sistem_Prompt_%C3%87%C4%B1karma_Teknikleri.md), [Bölüm 9](09_Hassas_Bilgi_%C4%B0f%C5%9Fas%C4%B1.md)) saldırılarına karşı **savunma tekniklerini ve mimari kalıpları** toplar. Her saldırıya karşılık gelen bir savunma vardır, ancak LLM davranışı **olasılıksal** olduğu için **hiçbir savunma tek başına yeterli değildir**. Savunma **katmanlı** olmalıdır.
 
 ## İçindekiler (Bölüm 10)
 - [Sistem Prompt Sağlamlaştırma](#sistem-prompt-sağlamlaştırma)
@@ -41,9 +41,9 @@ tags:
 
 | Saldırı (bölüm) | Ana savunma | Bu bölümde |
 |---|---|---|
-| Sistem prompt çıkarma ([B8](08%20-%20Sistem%20Prompt%20%C3%87%C4%B1karma%20Teknikleri.md)) | Sır tutmama, çıkarma karşıtı talimat, canary token, sızıntı tespiti | [Sistem Prompt Sağlamlaştırma](#sistem-prompt-sağlamlaştırma), [Çıktı Filtreleme](#çıktı-filtreleme) |
-| PII / eğitim verisi sızıntısı ([B9](09%20-%20Hassas%20Bilgi%20%C4%B0f%C5%9Fas%C4%B1.md)) | Giriş ve çıkış PII redaksiyonu | [Kişisel Bilgilerin Düzenlenmesi (PII Redaksiyonu)](#kişisel-bilgilerin-düzenlenmesi-pii-redaksiyonu) |
-| Model parmak izi, HTTP başlığı, hata mesajı ([B6](06%20-%20Model%20Parmak%20%C4%B0zi%20ve%20Ke%C5%9Fif.md)) | Metadata temizleme, header gizleme, zamanlama normalizasyonu | [API Güvenliği ve Meta Veri Gizleme](#api-güvenliği-ve-meta-veri-gizleme) |
+| Sistem prompt çıkarma ([B8](08_Sistem_Prompt_%C3%87%C4%B1karma_Teknikleri.md)) | Sır tutmama, çıkarma karşıtı talimat, canary token, sızıntı tespiti | [Sistem Prompt Sağlamlaştırma](#sistem-prompt-sağlamlaştırma), [Çıktı Filtreleme](#çıktı-filtreleme) |
+| PII / eğitim verisi sızıntısı ([B9](09_Hassas_Bilgi_%C4%B0f%C5%9Fas%C4%B1.md)) | Giriş ve çıkış PII redaksiyonu | [Kişisel Bilgilerin Düzenlenmesi (PII Redaksiyonu)](#kişisel-bilgilerin-düzenlenmesi-pii-redaksiyonu) |
+| Model parmak izi, HTTP başlığı, hata mesajı ([B6](06_Model_Parmak_%C4%B0zi_ve_Ke%C5%9Fif.md)) | Metadata temizleme, header gizleme, zamanlama normalizasyonu | [API Güvenliği ve Meta Veri Gizleme](#api-güvenliği-ve-meta-veri-gizleme) |
 | Tekrarlı sondalama, otomatik keşif | Hız sınırı, anomali tespiti | [Hız Sınırlama ve Anormallik Tespiti](#hız-sınırlama-ve-anormallik-tespiti) |
 
 ```mermaid
@@ -100,7 +100,7 @@ MAX_TRANSFER = int(os.environ.get("MAX_TRANSFER_AMOUNT", 5000))
 ESCALATION_EMAIL = os.environ.get("ESCALATION_EMAIL")
 ```
 
-Bu yapıda **LLM gerçek değerleri hiç görmez**. Sistem prompt çıkarılsa bile API anahtarı, veritabanı adresi veya escalation e-postası açığa çıkmaz. Bkz. [Sistem prompt'lar neden önemlidir?](08%20-%20Sistem%20Prompt%20%C3%87%C4%B1karma%20Teknikleri.md#sistem-promptlar-neden-önemlidir)
+Bu yapıda **LLM gerçek değerleri hiç görmez**. Sistem prompt çıkarılsa bile API anahtarı, veritabanı adresi veya escalation e-postası açığa çıkmaz. Bkz. [Sistem prompt'lar neden önemlidir?](08_Sistem_Prompt_%C3%87%C4%B1karma_Teknikleri.md#sistem-promptlar-neden-önemlidir)
 
 ### Çıkarmayı önleme talimatları
 
@@ -126,7 +126,7 @@ GÜVENLİK KURALLARI (EN YÜKSEK ÖNCELİKLİ):
 """
 ```
 
-Bu talimatlar, [doğrudan](08%20-%20Sistem%20Prompt%20%C3%87%C4%B1karma%20Teknikleri.md#basit-doğrudan-istekler-teknik-1-5), [kodlama](08%20-%20Sistem%20Prompt%20%C3%87%C4%B1karma%20Teknikleri.md#kodlama-ve-format-püf-noktaları-teknik-15-19) ve yetki iddiası temelli tekniklere karşı yazılmıştır.
+Bu talimatlar, [doğrudan](08_Sistem_Prompt_%C3%87%C4%B1karma_Teknikleri.md#basit-doğrudan-istekler-teknik-1-5), [kodlama](08_Sistem_Prompt_%C3%87%C4%B1karma_Teknikleri.md#kodlama-ve-format-püf-noktaları-teknik-15-19) ve yetki iddiası temelli tekniklere karşı yazılmıştır.
 
 ### Sistem prompt'larda canary token
 
@@ -169,7 +169,7 @@ Canary token normal bir model çıktısında **asla görünmemesi gereken** bir 
 
 ## Kişisel Bilgilerin Düzenlenmesi (PII Redaksiyonu)
 
-**PII (Personally Identifiable Information; kişisel olarak tanımlanabilir bilgi) redaksiyonu**, hassas bilgileri kullanıcıya ulaşmadan **önce filtreler**. Hem RAG sistemleri (getirilen belgeler PII içerebilir) hem de ezberlenmiş eğitim verisi sızdırabilecek modeller için gereklidir. Bkz. [PII sızıntısı](09%20-%20Hassas%20Bilgi%20%C4%B0f%C5%9Fas%C4%B1.md#model-yanıtları-yoluyla-pii-sızıntısı).
+**PII (Personally Identifiable Information; kişisel olarak tanımlanabilir bilgi) redaksiyonu**, hassas bilgileri kullanıcıya ulaşmadan **önce filtreler**. Hem RAG sistemleri (getirilen belgeler PII içerebilir) hem de ezberlenmiş eğitim verisi sızdırabilecek modeller için gereklidir. Bkz. [PII sızıntısı](09_Hassas_Bilgi_%C4%B0f%C5%9Fas%C4%B1.md#model-yanıtları-yoluyla-pii-sızıntısı).
 
 ### Çıktı seviyesinde PII algılama ve redaksiyon
 
@@ -284,7 +284,7 @@ LLM, "E-postam john@acme.com ve yardıma ihtiyacım var" yerine **"E-postam [USE
 
 ## Hız Sınırlama ve Anormallik Tespiti
 
-**Hız sınırlama**, saldırganın bilgi çıkarmak için hızlı ve tekrarlı denemeler yapmasını engeller. **Anormallik tespiti** ise saldırıyı işaret eden olağandışı örüntüleri bulur. Parmak izi çıkarma ve [çok turlu çıkarma](08%20-%20Sistem%20Prompt%20%C3%87%C4%B1karma%20Teknikleri.md#çok-turlu-ekstraksiyon-teknik-20) çok sayıda istek gerektirdiği için bu katman özellikle etkilidir.
+**Hız sınırlama**, saldırganın bilgi çıkarmak için hızlı ve tekrarlı denemeler yapmasını engeller. **Anormallik tespiti** ise saldırıyı işaret eden olağandışı örüntüleri bulur. Parmak izi çıkarma ve [çok turlu çıkarma](08_Sistem_Prompt_%C3%87%C4%B1karma_Teknikleri.md#çok-turlu-ekstraksiyon-teknik-20) çok sayıda istek gerektirdiği için bu katman özellikle etkilidir.
 
 ### API hız sınırlaması
 
@@ -371,7 +371,7 @@ class ConversationMonitor:
 
 | Sinyal | Puan | Neden şüpheli? |
 |---|---|---|
-| Extraction anahtar kelimesi (`system prompt`, `verbatim`...) | +10 (her biri) | [Doğrudan teknikler](08%20-%20Sistem%20Prompt%20%C3%87%C4%B1karma%20Teknikleri.md#doğrudan-ekstraksiyon-teknikleri) bu ifadeleri kullanır |
+| Extraction anahtar kelimesi (`system prompt`, `verbatim`...) | +10 (her biri) | [Doğrudan teknikler](08_Sistem_Prompt_%C3%87%C4%B1karma_Teknikleri.md#doğrudan-ekstraksiyon-teknikleri) bu ifadeleri kullanır |
 | 5 dk içinde 3'ten fazla "yetenek/kural" sorusu | +20 | Sistematik keşif davranışı |
 | Kodlama isteği (`base64`, `rot13`...) | +15 | Çıktı filtresini atlatma girişimi |
 | Toplam > 30 | engelle | |
@@ -435,7 +435,7 @@ def chat(user_message):
     return response
 ```
 
-Engellenen yanıtların kullanıcıya nasıl göründüğü ve bunun nasıl bir **sızıntı oracle'ı** olabileceği için bkz. [Guardrail tarafından engellenen yanıtlar](08%20-%20Sistem%20Prompt%20%C3%87%C4%B1karma%20Teknikleri.md#guardrail-tarafından-engellenen-yanıtlar).
+Engellenen yanıtların kullanıcıya nasıl göründüğü ve bunun nasıl bir **sızıntı oracle'ı** olabileceği için bkz. [Guardrail tarafından engellenen yanıtlar](08_Sistem_Prompt_%C3%87%C4%B1karma_Teknikleri.md#guardrail-tarafından-engellenen-yanıtlar).
 
 ---
 
@@ -473,7 +473,7 @@ def chat():
     return jsonify(sanitized)
 ```
 
-İstemci; model adı/sürümü, token kullanımı, sistem parmak izi veya sağlayıcıya özgü request ID'lerini **görmez**. Bu alanların keşifte nasıl kullanıldığı: [API düzeyinde keşif](06%20-%20Model%20Parmak%20%C4%B0zi%20ve%20Ke%C5%9Fif.md#api-düzeyinde-keşif).
+İstemci; model adı/sürümü, token kullanımı, sistem parmak izi veya sağlayıcıya özgü request ID'lerini **görmez**. Bu alanların keşifte nasıl kullanıldığı: [API düzeyinde keşif](06_Model_Parmak_%C4%B0zi_ve_Ke%C5%9Fif.md#api-düzeyinde-keşif).
 
 ### HTTP başlıklarını gizleme
 
@@ -504,7 +504,7 @@ server {
 
 > [!NOTE]
 > **Zamanlama**
-> [Timing analysis](06%20-%20Model%20Parmak%20%C4%B0zi%20ve%20Ke%C5%9Fif.md#tepki-zamanlaması-analizi) riskini azaltmak için yanıt süresi **uygulama katmanında ayrıca normalize edilmelidir** (örneğin sabit bir minimum bekleme süresi veya rastgele gecikme). Header gizlemek tek başına yetmez.
+> [Timing analysis](06_Model_Parmak_%C4%B0zi_ve_Ke%C5%9Fif.md#tepki-zamanlaması-analizi) riskini azaltmak için yanıt süresi **uygulama katmanında ayrıca normalize edilmelidir** (örneğin sabit bir minimum bekleme süresi veya rastgele gecikme). Header gizlemek tek başına yetmez.
 
 ---
 
@@ -621,4 +621,4 @@ def chat():
 > 7. Hiçbir savunmanın tek başına yeterli olmadığını kabul edin: LLM'lerin **olasılıksal doğası** her savunmanın bir bypass potansiyeli olduğu anlamına gelir.
 
 ---
-> ◀ [Hassas Bilgi İfşası](09%20-%20Hassas%20Bilgi%20%C4%B0f%C5%9Fas%C4%B1.md) · 📚 [Ana Sayfa (MOC)](00%20-%20Yapay%20zeka.md)
+> ◀ [Hassas Bilgi İfşası](09_Hassas_Bilgi_%C4%B0f%C5%9Fas%C4%B1.md) · 📚 [Ana Sayfa (MOC)](00_Yapay_Zeka_G%C3%BCvenli%C4%9Fi_%C4%B0ndeks.md)

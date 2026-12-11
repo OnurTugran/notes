@@ -91,7 +91,7 @@ Yakalanan trafikteki **DNS sorgu ve yanıtlarının** istatistiklerini verir. Ş
 - Ağda **hangi alan adlarının sorgulandığını** görmek
 
 > [!TIP]
-> Zararlı yazılım (botnet/C2) tespitinde sorgulanan alan adları önemli ipucudur. Tanımadığın, rastgele görünen ya da çok sık sorgulanan alan adlarına dikkat et. Bkz. [Bölüm 1 - Kullanım alanları](01_Giri%C5%9F.md).
+> Zararlı yazılım (botnet/C2) tespitinde sorgulanan alan adları önemli ipucudur. Tanımadığın, rastgele görünen ya da çok sık sorgulanan alan adlarına dikkat et. Bkz. [Bölüm 1 - Kullanım alanları](01_A%C4%9F_Trafi%C4%9Fi_Analizi_Giri%C5%9F.md).
 
 ---
 

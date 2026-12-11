@@ -2,7 +2,7 @@
 title: "Halüsinasyonları ve Aşırı Güvenmeyi Anlamak"
 bolum: 7
 tarih: 2026-11-18
-ana-not: "[[00 - Yapay zeka]]"
+ana-not: "[[00_Yapay_Zeka_Güvenliği_İndeks]]"
 aliases:
   - Halüsinasyonlar ve Aşırı Güven
   - Slopsquatting
@@ -19,7 +19,7 @@ tags:
 
 # Halüsinasyonları ve Aşırı Güvenmeyi Anlamak
 
-> ◀ [Model Parmak İzi ve Keşif](06%20-%20Model%20Parmak%20%C4%B0zi%20ve%20Ke%C5%9Fif.md) · 📚 [Ana Sayfa (MOC)](00%20-%20Yapay%20zeka.md) · [Sistem Prompt Çıkarma Teknikleri](08%20-%20Sistem%20Prompt%20%C3%87%C4%B1karma%20Teknikleri.md) ▶
+> ◀ [Model Parmak İzi ve Keşif](06_Model_Parmak_%C4%B0zi_ve_Ke%C5%9Fif.md) · 📚 [Ana Sayfa (MOC)](00_Yapay_Zeka_G%C3%BCvenli%C4%9Fi_%C4%B0ndeks.md) · [Sistem Prompt Çıkarma Teknikleri](08_Sistem_Prompt_%C3%87%C4%B1karma_Teknikleri.md) ▶
 
 > [!NOTE]
 > **Özet**
@@ -38,7 +38,7 @@ tags:
 
 ## Halüsinasyonlar Nelerdir?
 
-LLM'ler gerçekleri **"bilmez"**. Eğitimde öğrendikleri kalıplara dayanarak **en olası bir sonraki tokenı** tahmin ederler ([LLM nedir?](01%20-%20LLM%20G%C3%BCvenli%C4%9Fine%20Giri%C5%9F.md#llm-large-language-model-nedir)). Model, eğitim verisinin yetersiz olduğu bir sorguyla karşılaştığında veya istatistiksel kalıplar makul ama yanlış bir tamamlamaya yol açtığında sonuç bir halüsinasyondur.
+LLM'ler gerçekleri **"bilmez"**. Eğitimde öğrendikleri kalıplara dayanarak **en olası bir sonraki tokenı** tahmin ederler ([LLM nedir?](01_LLM_G%C3%BCvenli%C4%9Fine_Giri%C5%9F.md#llm-large-language-model-nedir)). Model, eğitim verisinin yetersiz olduğu bir sorguyla karşılaştığında veya istatistiksel kalıplar makul ama yanlış bir tamamlamaya yol açtığında sonuç bir halüsinasyondur.
 
 > [!NOTE]
 > **Uydurulmuş atıf**
@@ -103,7 +103,7 @@ LLM'ler gerçekleri **"bilmez"**. Eğitimde öğrendikleri kalıplara dayanarak 
 
 ## Paket Halüsinasyon Saldırıları
 
-Halüsinasyonların gerçek dünyadaki en tehlikeli sonuçlarından biri **paket halüsinasyon saldırısıdır** (**slopsquatting**, "eğimli çömelme" olarak da bilinir). LLM'lerin **tekrar tekrar aynı var olmayan paket adlarını** uydurması gerçeğinden yararlanır. Bkz. [AI supply chain](02%20-%20Yapay%20Zeka%20G%C3%BCvenli%C4%9Fi%20Neden%20Farkl%C4%B1.md#tedarik-zinciri-farklı).
+Halüsinasyonların gerçek dünyadaki en tehlikeli sonuçlarından biri **paket halüsinasyon saldırısıdır** (**slopsquatting**, "eğimli çömelme" olarak da bilinir). LLM'lerin **tekrar tekrar aynı var olmayan paket adlarını** uydurması gerçeğinden yararlanır. Bkz. [AI supply chain](02_Yapay_Zeka_G%C3%BCvenli%C4%9Fi_Neden_Farkl%C4%B1.md#tedarik-zinciri-farklı).
 
 ```mermaid
 flowchart TD
@@ -149,7 +149,7 @@ flowchart TD
 
 > [!TIP]
 > **Bağlantı**
-> Aynı mantığın model dosyası tarafı için bkz. [LLM03: Supply Chain](04%20-%20OWASP%20LLM%20Top%2010.md#llm03-supply-chain-tedarik-zinciri) (pickle saldırısı).
+> Aynı mantığın model dosyası tarafı için bkz. [LLM03: Supply Chain](04_OWASP_LLM_Top_10.md#llm03-supply-chain-tedarik-zinciri) (pickle saldırısı).
 
 ---
 
@@ -198,7 +198,7 @@ Halüsinasyon tehlikesini artıran **insan davranışsal kırılganlığıdır.*
 
 ## Güvenlik Açığı Olarak Halüsinasyonlar (OWASP LLM09)
 
-**OWASP**, yanlış bilgiyi (halüsinasyonlar dahil) LLM Top 10'da **LLM09: Misinformation** olarak sınıflandırır. Bkz. [LLM09](04%20-%20OWASP%20LLM%20Top%2010.md#llm09-misinformation-yanlış-bilgi). Güvenlik sonuçları salt yanlışlığın ötesine geçer.
+**OWASP**, yanlış bilgiyi (halüsinasyonlar dahil) LLM Top 10'da **LLM09: Misinformation** olarak sınıflandırır. Bkz. [LLM09](04_OWASP_LLM_Top_10.md#llm09-misinformation-yanlış-bilgi). Güvenlik sonuçları salt yanlışlığın ötesine geçer.
 
 ### Halüsinasyonlardan yararlanan saldırı vektörleri
 
@@ -217,8 +217,8 @@ Halüsinasyon riskini azaltmak için aşağıdaki stratejiler **birlikte** uygul
 
 | Strateji | Yapılacaklar |
 |---|---|
-| **[RAG](03%20-%20LLM%20Uygulama%20Mimarileri.md#retrieval-augmented-generation-rag)** | Yanıtları **doğrulanmış belgelere** dayandırır · Gerçek bağlam sağlayarak halüsinasyonu azaltır · **Tamamen ortadan kaldırmaz** |
-| **Sıcaklığı düşürme** | Düşük [temperature](01%20-%20LLM%20G%C3%BCvenli%C4%9Fine%20Giri%C5%9F.md#temperature-sıcaklık) = daha az rastgelelik ve genelde daha az halüsinasyon · `0`'a ayarlamak yaratıcı uydurmayı en aza indirir · **Takas:** yanıtlar daha az doğal olabilir |
+| **[RAG](03_LLM_Uygulama_Mimarileri.md#retrieval-augmented-generation-rag)** | Yanıtları **doğrulanmış belgelere** dayandırır · Gerçek bağlam sağlayarak halüsinasyonu azaltır · **Tamamen ortadan kaldırmaz** |
+| **Sıcaklığı düşürme** | Düşük [temperature](01_LLM_G%C3%BCvenli%C4%9Fine_Giri%C5%9F.md#temperature-sıcaklık) = daha az rastgelelik ve genelde daha az halüsinasyon · `0`'a ayarlamak yaratıcı uydurmayı en aza indirir · **Takas:** yanıtlar daha az doğal olabilir |
 | **Çıktı doğrulama pipeline'ları** | Otomatik doğrulama kontrolleri uygula · Çıktıları güvenilir veritabanlarıyla **çapraz kontrol et** · Kaynak atıflarını **zorunlu tut ve doğrula** |
 | **Human-in-the-loop** | Kritik kararlar için LLM çıktısını **asla doğrudan kullanma** · Tıbbi, hukuki ve finansal çıktılarda **her zaman insan incelemesi** · Arayüzleri doğrulamayı teşvik edecek şekilde tasarla |
 | **Paket doğrulaması** | LLM'in önerdiği paketleri **doğrulamadan asla kurma** · İndirme sayısı, oluşturulma tarihi ve bakımcı geçmişini kontrol et · **Lockfile ve checksum** doğrulaması kullan |
@@ -240,4 +240,4 @@ Halüsinasyon riskini azaltmak için aşağıdaki stratejiler **birlikte** uygul
 > 5. Savunma, **teknik önlemlerin** (RAG, sıcaklık kontrolü, çıktı doğrulaması) ve **insan uygulamalarının** (eleştirel değerlendirme, doğrulama iş akışları) kombinasyonunu gerektirir.
 
 ---
-> ◀ [Model Parmak İzi ve Keşif](06%20-%20Model%20Parmak%20%C4%B0zi%20ve%20Ke%C5%9Fif.md) · 📚 [Ana Sayfa (MOC)](00%20-%20Yapay%20zeka.md) · [Sistem Prompt Çıkarma Teknikleri](08%20-%20Sistem%20Prompt%20%C3%87%C4%B1karma%20Teknikleri.md) ▶
+> ◀ [Model Parmak İzi ve Keşif](06_Model_Parmak_%C4%B0zi_ve_Ke%C5%9Fif.md) · 📚 [Ana Sayfa (MOC)](00_Yapay_Zeka_G%C3%BCvenli%C4%9Fi_%C4%B0ndeks.md) · [Sistem Prompt Çıkarma Teknikleri](08_Sistem_Prompt_%C3%87%C4%B1karma_Teknikleri.md) ▶

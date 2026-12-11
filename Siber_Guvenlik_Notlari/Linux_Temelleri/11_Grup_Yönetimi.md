@@ -161,7 +161,7 @@ Sahibi ve grup tam yetkili, **diğerleri giremez.**
 > [!WARNING]
 > Bazı gruplar **yönetici yetkisine eş değerdir.** Bir kullanıcıyı `sudo` (Red Hat'te `wheel`) grubuna eklemek ona yönetici yetkisi verir. `docker` grubundaki bir kullanıcı da konteyner üzerinden pratikte root'a yükselebilir ([Konteynerler](../Linux_Komutlar%C4%B1/12_Konteynerler_Docker_ve_LXC.md)).
 
-Sızma testinde ve savunmada `id`, `groups` ve `/etc/group` çıktısına bakmak, bir hesabın hangi ayrıcalıklara sahip olduğunu görmenin ilk adımıdır: [Yetki Yükseltme](../Yetki%20Y%C3%BCkseltme/00_Yetki_Y%C3%BCkseltme.md).
+Sızma testinde ve savunmada `id`, `groups` ve `/etc/group` çıktısına bakmak, bir hesabın hangi ayrıcalıklara sahip olduğunu görmenin ilk adımıdır: [Yetki Yükseltme](../Yetki_Y%C3%BCkseltme/00_Yetki_Y%C3%BCkseltme.md).
 
 ## 7. Hızlı Özet
 

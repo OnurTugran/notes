@@ -17,15 +17,15 @@ tags:
 
 | Konu | Not |
 |---|---|
-| Yapay zeka / LLM güvenliği | [Yapay Zeka Güvenliği (10 bölüm)](Yapay_Zeka_G%C3%BCvenli%C4%9Fi/00%20-%20Yapay%20zeka.md) |
+| Yapay zeka / LLM güvenliği | [Yapay Zeka Güvenliği (10 bölüm)](Yapay_Zeka_G%C3%BCvenli%C4%9Fi/00_Yapay_Zeka_G%C3%BCvenli%C4%9Fi_%C4%B0ndeks.md) |
 | Açık kaynak istihbaratı | [OSINT](OSINT/00_OSINT_%C4%B0ndeks.md) |
-| Kablosuz ağlar | [Wi-Fi Hackleme](Wi-Fi%20Hackleme/00_Wi-Fi_Hackleme_%C4%B0ndex.md) |
+| Kablosuz ağlar | [Wi-Fi Hackleme](Wi-Fi_Hackleme/00_Wi-Fi_Hackleme_%C4%B0ndex.md) |
 | Web temelleri | [Modern Web Nasıl Çalışır?](Modern_Web_Nas%C4%B1l_%C3%87al%C4%B1%C5%9F%C4%B1r/00_Modern_Web_%C4%B0ndeks.md) |
-| Web zafiyetleri | [Web Hacking / SQL Injection](Web_Hack%C4%B1ng/00_Web_Hacking_Index.md) |
+| Web zafiyetleri | [Web Hacking / SQL Injection](Web_Hacking/00_Web_Hacking_Index.md) |
 | OWASP Top 10 | [OWASP Top 10](OWASP_Top_10/00_OWASP_Top_10_Indeks.md) |
 | Dizin tarama | [Dizin Tarama](Dizin_Tarama/00_Dizin_Tarama_Indeks.md) |
 | CMS | [WordPress Pentest](WordPress/00_WordPress_%C4%B0ndeks.md) |
-| Yetki yükseltme | [Yetki Yükseltme](Yetki%20Y%C3%BCkseltme/00_Yetki_Y%C3%BCkseltme.md) |
+| Yetki yükseltme | [Yetki Yükseltme](Yetki_Y%C3%BCkseltme/00_Yetki_Y%C3%BCkseltme.md) |
 | Kriptoloji | [Kriptoloji](Kriptoloji/00_Kriptoloji_%C4%B0ndeks.md) |
 | Linux | [Linux Komutları](Linux_Komutlar%C4%B1/00_Linux_Komutlar%C4%B1.md) |
 | Linux (teori) | [Linux Temelleri](Linux_Temelleri/00_Linux_Temelleri_%C4%B0ndeks.md) |

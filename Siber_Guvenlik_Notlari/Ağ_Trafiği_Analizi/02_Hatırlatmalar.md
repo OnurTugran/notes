@@ -16,7 +16,7 @@ tags:
 
 # Bölüm 2 - Hatırlatmalar
 
-> ◀ [Bölüm 1 - Giriş](01_Giri%C5%9F.md) · 📚 [İndeks](00_A%C4%9F_Trafi%C4%9Fi_Analizi_%C4%B0ndeks.md)
+> ◀ [Bölüm 1 - Giriş](01_A%C4%9F_Trafi%C4%9Fi_Analizi_Giri%C5%9F.md) · 📚 [İndeks](00_A%C4%9F_Trafi%C4%9Fi_Analizi_%C4%B0ndeks.md)
 
 `tcpdump` ve Wireshark gibi ağ analizi araçlarına geçmeden önce ağ temellerini kısaca tekrar ediyoruz.
 
@@ -106,11 +106,11 @@ flowchart TB
 > [!WARNING]
 > **Analiz gözüyle portlar**
 > - **Şifresiz protokoller:** FTP (`21`), Telnet (`23`), HTTP (`80`), POP3 (`110`) ve IMAP (`143`) varsayılan olarak veriyi (kullanıcı adı, parola dahil) **düz metin** taşır; trafik yakalanırsa doğrudan okunabilir. SSH (`22`) ve HTTPS (`443`) şifrelidir.
-> - **Standart dışı port:** Bu tablodaki servislerin dışında bir portta yoğun trafik görmek, [Bölüm 1'deki](01_Giri%C5%9F.md) "monitörleme" kullanım alanıdır ve şüphe uyandırır (örn. bilinmeyen bir servis ya da arka kapı).
+> - **Standart dışı port:** Bu tablodaki servislerin dışında bir portta yoğun trafik görmek, [Bölüm 1'deki](01_A%C4%9F_Trafi%C4%9Fi_Analizi_Giri%C5%9F.md) "monitörleme" kullanım alanıdır ve şüphe uyandırır (örn. bilinmeyen bir servis ya da arka kapı).
 > - **Yönetim portları:** SSH (`22`), RDP (`3389`) ve Telnet (`23`) kaba kuvvet saldırılarının sık hedefidir. Linux'ta dinleyen portları görmek için `ss -tulpn` ([Ağ Yapılandırması](../Linux_Komutlar%C4%B1/06_A%C4%9F_Yap%C4%B1land%C4%B1rmas%C4%B1_ve_G%C3%BCvenli%C4%9Fi.md)).
 
 > [!TIP]
 > DNS (`53`) genelde **UDP**, web (`80`/`443`), SSH ve SMTP gibi güvenilir aktarım isteyen servisler **TCP** kullanır. Hangisinin kullanıldığı taşıma katmanı başlığında görünür.
 
 ---
-> ◀ [Bölüm 1 - Giriş](01_Giri%C5%9F.md) · 📚 [İndeks](00_A%C4%9F_Trafi%C4%9Fi_Analizi_%C4%B0ndeks.md) · [Bölüm 3 - Temel Araçlar](03_Temel_Ara%C3%A7lar.md) ▶
+> ◀ [Bölüm 1 - Giriş](01_A%C4%9F_Trafi%C4%9Fi_Analizi_Giri%C5%9F.md) · 📚 [İndeks](00_A%C4%9F_Trafi%C4%9Fi_Analizi_%C4%B0ndeks.md) · [Bölüm 3 - Temel Araçlar](03_Temel_Ara%C3%A7lar.md) ▶

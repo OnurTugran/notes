@@ -58,7 +58,7 @@ Bu teknoloji sıklıkla şunlar için kullanılır:
 - Ağ trafiğini yakalayan ve merkezi olarak analiz eden araçlar (tcpdump, Wireshark, ELK, SIEM): [Bölüm 3 - Temel Araçlar](03_Temel_Ara%C3%A7lar.md)
 - Port ve bağlantı komutları (`ss`, `netstat`, `ping`): [Ağ Yapılandırması ve Güvenliği](../Linux_Komutlar%C4%B1/06_A%C4%9F_Yap%C4%B1land%C4%B1rmas%C4%B1_ve_G%C3%BCvenli%C4%9Fi.md)
 - Trafiği filtreleyen güvenlik duvarı: [Iptables](../Linux_Komutlar%C4%B1/07_Iptables_G%C3%BCvenlik_Duvar%C4%B1.md)
-- Kablosuz ağda paket yakalama ve çözme: [Wi-Fi Hackleme](../Wi-Fi%20Hackleme/00_Wi-Fi_Hackleme_%C4%B0ndex.md)
+- Kablosuz ağda paket yakalama ve çözme: [Wi-Fi Hackleme](../Wi-Fi_Hackleme/00_Wi-Fi_Hackleme_%C4%B0ndex.md)
 
 ---
 > 📚 [İndeks](00_A%C4%9F_Trafi%C4%9Fi_Analizi_%C4%B0ndeks.md) · [Bölüm 2 - Hatırlatmalar](02_Hat%C4%B1rlatmalar.md) ▶

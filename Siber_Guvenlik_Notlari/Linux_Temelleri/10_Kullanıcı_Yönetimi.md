@@ -153,7 +153,7 @@ mehmet:$6$aB1...:19450:0:99999:7:::
 
 > [!WARNING]
 > **Güvenlik notu**
-> `/etc/shadow` okunabilir veya yazılabilir durumdaysa, hash'ler çevrimdışı kırılabilir ya da parola doğrudan değiştirilebilir. Hash'lerin nasıl çalıştığı için: [Hash Fonksiyonlar](../Kriptoloji/05_Hash_Fonksiyonlar_ve_Algoritmalar%C4%B1.md). Yetki yükseltmede bu dosyalar ilk kontrol edilenlerdendir: [Yetki Yükseltme](../Yetki%20Y%C3%BCkseltme/00_Yetki_Y%C3%BCkseltme.md).
+> `/etc/shadow` okunabilir veya yazılabilir durumdaysa, hash'ler çevrimdışı kırılabilir ya da parola doğrudan değiştirilebilir. Hash'lerin nasıl çalıştığı için: [Hash Fonksiyonlar](../Kriptoloji/05_Hash_Fonksiyonlar_ve_Algoritmalar%C4%B1.md). Yetki yükseltmede bu dosyalar ilk kontrol edilenlerdendir: [Yetki Yükseltme](../Yetki_Y%C3%BCkseltme/00_Yetki_Y%C3%BCkseltme.md).
 
 ### c) `/etc/skel` (Skeleton)
 Yeni bir kullanıcı oluşturulduğunda (örn. `useradd -m`) bu dizindeki **her şey** yeni kullanıcının ev dizinine kopyalanır. Örneğin `.bashrc`'yi buraya koyarsan yeni açılan her kullanıcı bu ayarı otomatik alır ([Bölüm 3 - .bashrc](03_Linux_Kabu%C4%9Fu_Shell.md)).

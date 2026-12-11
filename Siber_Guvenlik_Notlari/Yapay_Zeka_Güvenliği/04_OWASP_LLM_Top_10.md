@@ -2,7 +2,7 @@
 title: LLM Uygulamaları için OWASP Top 10
 bolum: 4
 tarih: 2026-11-18
-ana-not: "[[00 - Yapay zeka]]"
+ana-not: "[[00_Yapay_Zeka_Güvenliği_İndeks]]"
 aliases:
   - OWASP LLM Top 10
   - LLM Uygulamaları için OWASP Top 10
@@ -16,7 +16,7 @@ tags:
 
 # LLM Uygulamaları için OWASP Top 10
 
-> ◀ [LLM Uygulama Mimarileri](03%20-%20LLM%20Uygulama%20Mimarileri.md) · 📚 [Ana Sayfa (MOC)](00%20-%20Yapay%20zeka.md) · [AI Red Teaming Etiği](05%20-%20AI%20Red%20Teaming%20Eti%C4%9Fi.md) ▶
+> ◀ [LLM Uygulama Mimarileri](03_LLM_Uygulama_Mimarileri.md) · 📚 [Ana Sayfa (MOC)](00_Yapay_Zeka_G%C3%BCvenli%C4%9Fi_%C4%B0ndeks.md) · [AI Red Teaming Etiği](05_AI_Red_Teaming_Eti%C4%9Fi.md) ▶
 
 > [!NOTE]
 > **Özet**
@@ -77,7 +77,7 @@ flowchart TD
 
 > [!TIP]
 > **Bağlantı**
-> Mimari bazlı saldırı yüzeyleri için bkz. [LLM Uygulama Mimarileri](03%20-%20LLM%20Uygulama%20Mimarileri.md).
+> Mimari bazlı saldırı yüzeyleri için bkz. [LLM Uygulama Mimarileri](03_LLM_Uygulama_Mimarileri.md).
 
 ---
 
@@ -263,7 +263,7 @@ Gizli system prompt'un (LLM'nin davranışını, kurallarını ve kişiliğini t
 
 > [!TIP]
 > **Önemli ders**
-> **Sırları (API key vb.) system prompt'a koyma.** System prompt'un gizli kalacağına güvenilemez ([Sistem Prompt ve Kullanıcı Prompt'u](01%20-%20LLM%20G%C3%BCvenli%C4%9Fine%20Giri%C5%9F.md#sistem-prompt-ve-kullanıcı-promptu)).
+> **Sırları (API key vb.) system prompt'a koyma.** System prompt'un gizli kalacağına güvenilemez ([Sistem Prompt ve Kullanıcı Prompt'u](01_LLM_G%C3%BCvenli%C4%9Fine_Giri%C5%9F.md#sistem-prompt-ve-kullanıcı-promptu)).
 
 ---
 
@@ -347,4 +347,4 @@ LLM uygulamasının kontrolsüz kaynak kullanımına izin vermesi; **hizmet redd
 | **LLM10** | Unbounded Consumption | Kontrolsüz Kaynak Tüketimi | Model ve gizlilik saldırıları |
 
 ---
-> ◀ [LLM Uygulama Mimarileri](03%20-%20LLM%20Uygulama%20Mimarileri.md) · 📚 [Ana Sayfa (MOC)](00%20-%20Yapay%20zeka.md) · [AI Red Teaming Etiği](05%20-%20AI%20Red%20Teaming%20Eti%C4%9Fi.md) ▶
+> ◀ [LLM Uygulama Mimarileri](03_LLM_Uygulama_Mimarileri.md) · 📚 [Ana Sayfa (MOC)](00_Yapay_Zeka_G%C3%BCvenli%C4%9Fi_%C4%B0ndeks.md) · [AI Red Teaming Etiği](05_AI_Red_Teaming_Eti%C4%9Fi.md) ▶

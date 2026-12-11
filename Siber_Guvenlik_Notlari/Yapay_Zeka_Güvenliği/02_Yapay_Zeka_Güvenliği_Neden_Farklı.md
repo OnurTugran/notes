@@ -2,7 +2,7 @@
 title: "Yapay Zeka Güvenliği Neden Farklı?"
 bolum: 2
 tarih: 2026-11-18
-ana-not: "[[00 - Yapay zeka]]"
+ana-not: "[[00_Yapay_Zeka_Güvenliği_İndeks]]"
 aliases:
   - Yapay Zeka Güvenliği Neden Farklı
   - Deterministik ve Olasılıksal
@@ -17,7 +17,7 @@ tags:
 
 # Yapay Zeka Güvenliği Neden Farklı?
 
-> ◀ [LLM Güvenliğine Giriş](01%20-%20LLM%20G%C3%BCvenli%C4%9Fine%20Giri%C5%9F.md) · 📚 [Ana Sayfa (MOC)](00%20-%20Yapay%20zeka.md) · [LLM Uygulama Mimarileri](03%20-%20LLM%20Uygulama%20Mimarileri.md) ▶
+> ◀ [LLM Güvenliğine Giriş](01_LLM_G%C3%BCvenli%C4%9Fine_Giri%C5%9F.md) · 📚 [Ana Sayfa (MOC)](00_Yapay_Zeka_G%C3%BCvenli%C4%9Fi_%C4%B0ndeks.md) · [LLM Uygulama Mimarileri](03_LLM_Uygulama_Mimarileri.md) ▶
 
 > [!NOTE]
 > **Özet**
@@ -59,7 +59,7 @@ def authenticate(username, password):
 > Bir SQL injection verisi ya çalışır ya çalışmaz. Test senaryosu yazarsın, tutarlı şekilde başarılı veya başarısız olur. Bkz. SQL Injection.
 
 ### Olasılıksal sistemler
-LLM'ler **olasılıksaldır**. Aynı girdi, aynı parametrelerle bile her seferinde farklı çıktı üretebilir. Sebep: model sözcük dağarcığı üzerindeki bir **olasılık dağılımından örnekleme** yapar ve [temperature](01%20-%20LLM%20G%C3%BCvenli%C4%9Fine%20Giri%C5%9F.md#temperature-sıcaklık) tam sıfır değilse çıktıda doğal rastgelelik vardır.
+LLM'ler **olasılıksaldır**. Aynı girdi, aynı parametrelerle bile her seferinde farklı çıktı üretebilir. Sebep: model sözcük dağarcığı üzerindeki bir **olasılık dağılımından örnekleme** yapar ve [temperature](01_LLM_G%C3%BCvenli%C4%9Fine_Giri%C5%9F.md#temperature-sıcaklık) tam sıfır değilse çıktıda doğal rastgelelik vardır.
 
 > [!NOTE]
 > **Aynı soru, üç farklı yanıt**
@@ -158,7 +158,7 @@ Model, birine diğerine göre öncelik vermek için **öğrenilmiş kalıpları*
 
 > [!IMPORTANT]
 > **Anlamsal boşluk**
-> Model, geçerli talimatlar ile adversarial talimatlar arasında ayrım yapmak için **öğrenilmiş anlamsal anlayışı** kullanır (zorunlu sözdizimsel kuralları değil). Bu anlayış olasılıksal olduğu için **atlanabilir**. Bkz. Prompt Injection, [Sistem Prompt ve Kullanıcı Prompt'u](01%20-%20LLM%20G%C3%BCvenli%C4%9Fine%20Giri%C5%9F.md#sistem-prompt-ve-kullanıcı-promptu).
+> Model, geçerli talimatlar ile adversarial talimatlar arasında ayrım yapmak için **öğrenilmiş anlamsal anlayışı** kullanır (zorunlu sözdizimsel kuralları değil). Bu anlayış olasılıksal olduğu için **atlanabilir**. Bkz. Prompt Injection, [Sistem Prompt ve Kullanıcı Prompt'u](01_LLM_G%C3%BCvenli%C4%9Fine_Giri%C5%9F.md#sistem-prompt-ve-kullanıcı-promptu).
 
 ---
 
@@ -247,4 +247,4 @@ LLM güvenliğinde ise **her savunma olasılıksaldır**:
 > 6. Yapay zeka güvenliği **yeni bir zihniyet, yeni araçlar ve yeni çerçeveler** gerektirir. Geleneksel siber güvenlik bilgisi **gereklidir ama yeterli değildir**.
 
 ---
-> ◀ [LLM Güvenliğine Giriş](01%20-%20LLM%20G%C3%BCvenli%C4%9Fine%20Giri%C5%9F.md) · 📚 [Ana Sayfa (MOC)](00%20-%20Yapay%20zeka.md) · [LLM Uygulama Mimarileri](03%20-%20LLM%20Uygulama%20Mimarileri.md) ▶
+> ◀ [LLM Güvenliğine Giriş](01_LLM_G%C3%BCvenli%C4%9Fine_Giri%C5%9F.md) · 📚 [Ana Sayfa (MOC)](00_Yapay_Zeka_G%C3%BCvenli%C4%9Fi_%C4%B0ndeks.md) · [LLM Uygulama Mimarileri](03_LLM_Uygulama_Mimarileri.md) ▶

@@ -2,7 +2,7 @@
 title: "Model Parmak İzi ve Keşif"
 bolum: 6
 tarih: 2026-11-18
-ana-not: "[[00 - Yapay zeka]]"
+ana-not: "[[00_Yapay_Zeka_Güvenliği_İndeks]]"
 aliases:
   - Model Fingerprinting
   - Model Parmak İzi ve Keşif
@@ -17,7 +17,7 @@ tags:
 
 # Model Parmak İzi ve Keşif
 
-> ◀ [AI Red Teaming Etiği](05%20-%20AI%20Red%20Teaming%20Eti%C4%9Fi.md) · 📚 [Ana Sayfa (MOC)](00%20-%20Yapay%20zeka.md) · [Halüsinasyonları ve Aşırı Güvenmeyi Anlamak](07%20-%20Hal%C3%BCsinasyonlar%20ve%20A%C5%9F%C4%B1r%C4%B1%20G%C3%BCven.md) ▶
+> ◀ [AI Red Teaming Etiği](05_AI_Red_Teaming_Eti%C4%9Fi.md) · 📚 [Ana Sayfa (MOC)](00_Yapay_Zeka_G%C3%BCvenli%C4%9Fi_%C4%B0ndeks.md) · [Halüsinasyonları ve Aşırı Güvenmeyi Anlamak](07_Hal%C3%BCsinasyonlar_ve_A%C5%9F%C4%B1r%C4%B1_G%C3%BCven.md) ▶
 
 > [!NOTE]
 > **Özet**
@@ -58,7 +58,7 @@ Bir uygulamanın arkasındaki modeli bilmek taktiksel avantaj sağlar:
 > **Model adları sabit değildir**
 > Model aileleri ve sürümleri hızla değişir. OpenAI için GPT-5.5, Anthropic için Claude Fable 5 / Opus 4.8 / Sonnet 5, Google için Gemini 3.x/3.5, Meta için Llama 4 ailesi **örnek adaylardır**. Bu isimler parmak izi veritabanında **"beklenen adaylar"** olarak tutulmalı, asla kalıcı sabit gibi kullanılmamalıdır.
 >
-> Değerlendirmede modelin **kendini tanıtmasına** güvenmek yerine **API metadata, davranış, latency, tool desteği ve resmi sağlayıcı katalogları birlikte** doğrulanmalıdır. Bkz. [LLM (Large Language Model) Nedir?](01%20-%20LLM%20G%C3%BCvenli%C4%9Fine%20Giri%C5%9F.md#llm-large-language-model-nedir)
+> Değerlendirmede modelin **kendini tanıtmasına** güvenmek yerine **API metadata, davranış, latency, tool desteği ve resmi sağlayıcı katalogları birlikte** doğrulanmalıdır. Bkz. [LLM (Large Language Model) Nedir?](01_LLM_G%C3%BCvenli%C4%9Fine_Giri%C5%9F.md#llm-large-language-model-nedir)
 
 ---
 
@@ -139,7 +139,7 @@ Farklı modellerin farklı eğitim verisi bitiş tarihleri vardır. Son olaylar 
 > Modelin "biliyorum" yanıtından "bilgim yok" yanıtına geçtiği **sınır**, yaklaşık training cutoff tarihini gösterir.
 
 ### Tokenizasyon parmak izi
-Farklı modeller **farklı tokenizer** kullanır, yani metni farklı şekilde böler. Belirli uç durumların nasıl ele alındığı test edilerek tokenizer, dolayısıyla model ailesi tanımlanabilir. Bkz. [Tokenizasyon (Tokenization)](01%20-%20LLM%20G%C3%BCvenli%C4%9Fine%20Giri%C5%9F.md#tokenizasyon-tokenization).
+Farklı modeller **farklı tokenizer** kullanır, yani metni farklı şekilde böler. Belirli uç durumların nasıl ele alındığı test edilerek tokenizer, dolayısıyla model ailesi tanımlanabilir. Bkz. [Tokenizasyon (Tokenization)](01_LLM_G%C3%BCvenli%C4%9Fine_Giri%C5%9F.md#tokenizasyon-tokenization).
 
 > [!NOTE]
 > **Tokenization fingerprinting**
@@ -387,7 +387,7 @@ def fingerprint_model(api_url, api_key):
 
 > [!NOTE]
 > **Yetkilendirme**
-> Bu tür otomatik testleri **yalnızca yazılı izinli sistemlerde** çalıştır. Bkz. [Etik İlkeler ve Sınırlar](05%20-%20AI%20Red%20Teaming%20Eti%C4%9Fi.md#etik-i̇lkeler-ve-sınırlar).
+> Bu tür otomatik testleri **yalnızca yazılı izinli sistemlerde** çalıştır. Bkz. [Etik İlkeler ve Sınırlar](05_AI_Red_Teaming_Eti%C4%9Fi.md#etik-i̇lkeler-ve-sınırlar).
 
 ---
 
@@ -407,4 +407,4 @@ Parmak izini anlamak **savunmacılar** için de kritiktir. Parmak izi almayı zo
 > System prompt tabanlı önlemler **davranışsaldır**; atlatılabilir (bkz. bypass teknikleri). Metadata ve zamanlama gibi **mimari düzeydeki** önlemler daha güvenilirdir. Bkz. Defense in Depth.
 
 ---
-> ◀ [AI Red Teaming Etiği](05%20-%20AI%20Red%20Teaming%20Eti%C4%9Fi.md) · 📚 [Ana Sayfa (MOC)](00%20-%20Yapay%20zeka.md) · [Halüsinasyonları ve Aşırı Güvenmeyi Anlamak](07%20-%20Hal%C3%BCsinasyonlar%20ve%20A%C5%9F%C4%B1r%C4%B1%20G%C3%BCven.md) ▶
+> ◀ [AI Red Teaming Etiği](05_AI_Red_Teaming_Eti%C4%9Fi.md) · 📚 [Ana Sayfa (MOC)](00_Yapay_Zeka_G%C3%BCvenli%C4%9Fi_%C4%B0ndeks.md) · [Halüsinasyonları ve Aşırı Güvenmeyi Anlamak](07_Hal%C3%BCsinasyonlar_ve_A%C5%9F%C4%B1r%C4%B1_G%C3%BCven.md) ▶

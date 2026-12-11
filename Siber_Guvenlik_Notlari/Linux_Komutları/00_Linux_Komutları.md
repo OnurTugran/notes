@@ -42,4 +42,4 @@ tags:
 - **Dinleyen portlar:** `ss -tulpn` ([06_Ağ_Yapılandırması_ve_Güvenliği](06_A%C4%9F_Yap%C4%B1land%C4%B1rmas%C4%B1_ve_G%C3%BCvenli%C4%9Fi.md))
 - **Yorumsuz config oku:** `grep -vE "^\s*(#|$)" dosya` ([02_Metin_İşleme_ve_Regex](02_Metin_%C4%B0%C5%9Fleme_ve_Regex.md))
 - **Hızlı dosya sunucusu:** `python3 -m http.server` ([09_Web_Sunucusu_ve_Dosya_Transferi](09_Web_Sunucusu_ve_Dosya_Transferi.md))
-- Yetki yükseltme notları: [00_Yetki_Yükseltme](../Yetki%20Y%C3%BCkseltme/00_Yetki_Y%C3%BCkseltme.md)
+- Yetki yükseltme notları: [00_Yetki_Yükseltme](../Yetki_Y%C3%BCkseltme/00_Yetki_Y%C3%BCkseltme.md)

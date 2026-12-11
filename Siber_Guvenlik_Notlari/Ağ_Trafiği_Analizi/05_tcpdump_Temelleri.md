@@ -55,7 +55,7 @@ Durdurmak için `CTRL+C`.
 > - Başkalarının çerçevelerini görmek için kartın **monitor moduna** alınması gerekir. Monitor modda bile korumalı (WPA2/3) ağların veri içeriği şifreli görünür; çözmek için o ağın parolası ve el sıkışması (handshake) gerekir.
 > - Kablolu ağda da benzer şekilde **switch** yalnızca sana ait trafiği sana gönderir.
 >
-> Monitor mod ve şifre çözme için: [Wi-Fi Çalışma Modları](../Wi-Fi%20Hackleme/05_Wi-Fi_%C3%87al%C4%B1%C5%9Fma_Modlar%C4%B1.md), [Airmon-ng](../Wi-Fi%20Hackleme/06.1_Airmon-ng.md), [Airdecap-ng](../Wi-Fi%20Hackleme/06.5_Airdecap-ng.md). Başkalarının ağ trafiğini yakalamak yalnızca **kendi ağında ya da yazılı izinle** yapılmalıdır; izinsiz dinleme yasa dışıdır.
+> Monitor mod ve şifre çözme için: [Wi-Fi Çalışma Modları](../Wi-Fi_Hackleme/05_Wi-Fi_%C3%87al%C4%B1%C5%9Fma_Modlar%C4%B1.md), [Airmon-ng](../Wi-Fi_Hackleme/06.1_Airmon-ng.md), [Airdecap-ng](../Wi-Fi_Hackleme/06.5_Airdecap-ng.md). Başkalarının ağ trafiğini yakalamak yalnızca **kendi ağında ya da yazılı izinle** yapılmalıdır; izinsiz dinleme yasa dışıdır.
 
 ## 3. tcpdump Çıktısını Anlama
 Çıktıda **her satır yakalanan bir pakettir.** Satırda şunlar bulunur:

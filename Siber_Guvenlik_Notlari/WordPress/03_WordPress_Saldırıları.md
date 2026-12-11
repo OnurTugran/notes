@@ -271,7 +271,7 @@ Server username: www-data (33)
 
 ## Sonraki Adımlar
 
-- [Yetki Yükseltme](../Yetki%20Y%C3%BCkseltme/00_Yetki_Y%C3%BCkseltme.md) ile `www-data`'dan yükseltme
+- [Yetki Yükseltme](../Yetki_Y%C3%BCkseltme/00_Yetki_Y%C3%BCkseltme.md) ile `www-data`'dan yükseltme
 - Yapılandırma dosyalarında kimlik bilgisi arama (`wp-config.php`)
 - Veritabanı erişimi ve kullanıcı hash'lerini inceleme
 

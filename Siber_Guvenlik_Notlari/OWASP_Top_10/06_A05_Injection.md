@@ -68,7 +68,7 @@ query = "SELECT * FROM accounts WHERE customer_id = ?"
 rows = db.execute(query, [request.args["id"]])
 ```
 
-> Detaylı SQLi teknikleri için: [SQL Injection Temelleri](../Web_Hack%C4%B1ng/01_SQL_Injection_Temelleri.md)
+> Detaylı SQLi teknikleri için: [SQL Injection Temelleri](../Web_Hacking/01_SQL_Injection_Temelleri.md)
 
 ---
 

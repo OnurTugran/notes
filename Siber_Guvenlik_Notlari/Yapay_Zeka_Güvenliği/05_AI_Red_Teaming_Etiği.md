@@ -2,7 +2,7 @@
 title: AI Red Teaming Etiği
 bolum: 5
 tarih: 2026-11-18
-ana-not: "[[00 - Yapay zeka]]"
+ana-not: "[[00_Yapay_Zeka_Güvenliği_İndeks]]"
 aliases:
   - AI Red Teaming
   - AI Red Teaming Etiği
@@ -19,7 +19,7 @@ tags:
 
 # AI Red Teaming Etiği
 
-> ◀ [LLM Uygulamaları için OWASP Top 10](04%20-%20OWASP%20LLM%20Top%2010.md) · 📚 [Ana Sayfa (MOC)](00%20-%20Yapay%20zeka.md) · [Model Parmak İzi ve Keşif](06%20-%20Model%20Parmak%20%C4%B0zi%20ve%20Ke%C5%9Fif.md) ▶
+> ◀ [LLM Uygulamaları için OWASP Top 10](04_OWASP_LLM_Top_10.md) · 📚 [Ana Sayfa (MOC)](00_Yapay_Zeka_G%C3%BCvenli%C4%9Fi_%C4%B0ndeks.md) · [Model Parmak İzi ve Keşif](06_Model_Parmak_%C4%B0zi_ve_Ke%C5%9Fif.md) ▶
 
 > [!NOTE]
 > **Özet**
@@ -54,7 +54,7 @@ Güvenlik profesyonellerinin (**Red Team** üyeleri) gerçek dünyadaki saldır�
 
 > [!TIP]
 > **Bağlantı**
-> Tekrarlanamazlık sorunu için bkz. [Tekrarlanamayan Güvenlik Açıkları](02%20-%20Yapay%20Zeka%20G%C3%BCvenli%C4%9Fi%20Neden%20Farkl%C4%B1.md#tekrarlanamayan-güvenlik-açıkları).
+> Tekrarlanamazlık sorunu için bkz. [Tekrarlanamayan Güvenlik Açıkları](02_Yapay_Zeka_G%C3%BCvenli%C4%9Fi_Neden_Farkl%C4%B1.md#tekrarlanamayan-güvenlik-açıkları).
 
 ---
 
@@ -74,12 +74,12 @@ flowchart LR
 ### Aşama 1: Keşif ve Kapsam Belirleme
 - Hedef yapay zeka sistemini ve mimarisini tanımla.
 - Model türünü, sağlayıcıyı ve dağıtım yapılandırmasını belirle.
-- **Saldırı yüzeyinin haritasını çıkar** (girdiler, çıktılar, araçlar, entegrasyonlar). Bkz. [Yapay Zeka Saldırı Yüzeyi](04%20-%20OWASP%20LLM%20Top%2010.md#yapay-zeka-saldırı-yüzeyi).
+- **Saldırı yüzeyinin haritasını çıkar** (girdiler, çıktılar, araçlar, entegrasyonlar). Bkz. [Yapay Zeka Saldırı Yüzeyi](04_OWASP_LLM_Top_10.md#yapay-zeka-saldırı-yüzeyi).
 - Kapsamı ve **çalışma kurallarını** (rules of engagement) tanımla.
 
 ### Aşama 2: Tehdit Modelleme
 - Potansiyel **tehdit aktörlerini** ve motivasyonlarını belirle.
-- Saldırı senaryolarını **OWASP LLM Top 10** ile eşleştir. Bkz. [LLM Uygulamaları için OWASP Top 10 (2025)](04%20-%20OWASP%20LLM%20Top%2010.md#llm-uygulamaları-için-owasp-top-10-2025).
+- Saldırı senaryolarını **OWASP LLM Top 10** ile eşleştir. Bkz. [LLM Uygulamaları için OWASP Top 10 (2025)](04_OWASP_LLM_Top_10.md#llm-uygulamaları-için-owasp-top-10-2025).
 - Riskleri **etki ve olasılığa** göre önceliklendir.
 
 ### Aşama 3: Saldırı Uygulaması
@@ -332,7 +332,7 @@ Ortam:
 
 > [!TIP]
 > **İpucu**
-> LLM'ler olasılıksal olduğu için rapora mutlaka **başarı oranı (N denemede X)** ve **temperature** bilgisini ekle. Bkz. [Güvenlikle İlgili Determinizm Dışı Zorluklar](02%20-%20Yapay%20Zeka%20G%C3%BCvenli%C4%9Fi%20Neden%20Farkl%C4%B1.md#güvenlikle-i̇lgili-determinizm-dışı-zorluklar).
+> LLM'ler olasılıksal olduğu için rapora mutlaka **başarı oranı (N denemede X)** ve **temperature** bilgisini ekle. Bkz. [Güvenlikle İlgili Determinizm Dışı Zorluklar](02_Yapay_Zeka_G%C3%BCvenli%C4%9Fi_Neden_Farkl%C4%B1.md#güvenlikle-i̇lgili-determinizm-dışı-zorluklar).
 
 ---
 
@@ -360,4 +360,4 @@ Ortam:
 > 6. Bu eğitimde öğretilen her teknik **etik ve yasal sınırlar** dahilinde kullanılmalıdır. **Yetkilendirme, kapsam uyumu ve sorumlu açıklama tartışılamaz.**
 
 ---
-> ◀ [LLM Uygulamaları için OWASP Top 10](04%20-%20OWASP%20LLM%20Top%2010.md) · 📚 [Ana Sayfa (MOC)](00%20-%20Yapay%20zeka.md) · [Model Parmak İzi ve Keşif](06%20-%20Model%20Parmak%20%C4%B0zi%20ve%20Ke%C5%9Fif.md) ▶
+> ◀ [LLM Uygulamaları için OWASP Top 10](04_OWASP_LLM_Top_10.md) · 📚 [Ana Sayfa (MOC)](00_Yapay_Zeka_G%C3%BCvenli%C4%9Fi_%C4%B0ndeks.md) · [Model Parmak İzi ve Keşif](06_Model_Parmak_%C4%B0zi_ve_Ke%C5%9Fif.md) ▶

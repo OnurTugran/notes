@@ -2,7 +2,7 @@
 title: "LLM Uygulama Mimarileri"
 bolum: 3
 tarih: 2026-11-18
-ana-not: "[[00 - Yapay zeka]]"
+ana-not: "[[00_Yapay_Zeka_Güvenliği_İndeks]]"
 aliases:
   - LLM Uygulama Mimarileri
 tags:
@@ -16,7 +16,7 @@ tags:
 
 # LLM Uygulama Mimarileri
 
-> ◀ [Yapay Zeka Güvenliği Neden Farklı?](02%20-%20Yapay%20Zeka%20G%C3%BCvenli%C4%9Fi%20Neden%20Farkl%C4%B1.md) · 📚 [Ana Sayfa (MOC)](00%20-%20Yapay%20zeka.md) · [LLM Uygulamaları için OWASP Top 10](04%20-%20OWASP%20LLM%20Top%2010.md) ▶
+> ◀ [Yapay Zeka Güvenliği Neden Farklı?](02_Yapay_Zeka_G%C3%BCvenli%C4%9Fi_Neden_Farkl%C4%B1.md) · 📚 [Ana Sayfa (MOC)](00_Yapay_Zeka_G%C3%BCvenli%C4%9Fi_%C4%B0ndeks.md) · [LLM Uygulamaları için OWASP Top 10](04_OWASP_LLM_Top_10.md) ▶
 
 > [!NOTE]
 > **Özet**
@@ -206,7 +206,7 @@ Ajan mimarileri, **model gerçek dünyada eylem yapabildiği için** LLM uygulam
 
 > [!TIP]
 > **Bağlantı**
-> "Olasılıksal davranışa güvenmek" sorunu için bkz. [Savunmacının İkilemi](02%20-%20Yapay%20Zeka%20G%C3%BCvenli%C4%9Fi%20Neden%20Farkl%C4%B1.md#savunmacının-i̇kilemi).
+> "Olasılıksal davranışa güvenmek" sorunu için bkz. [Savunmacının İkilemi](02_Yapay_Zeka_G%C3%BCvenli%C4%9Fi_Neden_Farkl%C4%B1.md#savunmacının-i̇kilemi).
 
 ---
 
@@ -332,4 +332,4 @@ MCP **protokol düzeyinde** saldırı vektörleri getirir:
 > **Her entegrasyon noktası bir saldırı yüzeyidir.** LLM'ye ne kadar çok yetenek verirsen, ondan o kadar çok şekilde yararlanılabilir. Güvenlik mimarisi, temelinde **Principle of Least Privilege (En Az Ayrıcalık İlkesi)** olacak şekilde tasarlanmalıdır.
 
 ---
-> ◀ [Yapay Zeka Güvenliği Neden Farklı?](02%20-%20Yapay%20Zeka%20G%C3%BCvenli%C4%9Fi%20Neden%20Farkl%C4%B1.md) · 📚 [Ana Sayfa (MOC)](00%20-%20Yapay%20zeka.md) · [LLM Uygulamaları için OWASP Top 10](04%20-%20OWASP%20LLM%20Top%2010.md) ▶
+> ◀ [Yapay Zeka Güvenliği Neden Farklı?](02_Yapay_Zeka_G%C3%BCvenli%C4%9Fi_Neden_Farkl%C4%B1.md) · 📚 [Ana Sayfa (MOC)](00_Yapay_Zeka_G%C3%BCvenli%C4%9Fi_%C4%B0ndeks.md) · [LLM Uygulamaları için OWASP Top 10](04_OWASP_LLM_Top_10.md) ▶

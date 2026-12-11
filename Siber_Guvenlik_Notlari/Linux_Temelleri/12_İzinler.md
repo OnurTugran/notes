@@ -204,7 +204,7 @@ drwxrwxrwt 10 root root 4096 Aug 01 12:00 /tmp
 > ```bash
 > find / -perm -4000 2>/dev/null
 > ```
-> ([Bölüm 6 - find](06_Dosya_ve_Dizinleri_Bulma.md) · [Linux Komutları indeksi](../Linux_Komutlar%C4%B1/00_Linux_Komutlar%C4%B1.md) · [Yetki Yükseltme](../Yetki%20Y%C3%BCkseltme/00_Yetki_Y%C3%BCkseltme.md)). `ls -l` çıktısında büyük `S` veya `T` görürsen, altında `x` izni olmadığı anlamına gelir.
+> ([Bölüm 6 - find](06_Dosya_ve_Dizinleri_Bulma.md) · [Linux Komutları indeksi](../Linux_Komutlar%C4%B1/00_Linux_Komutlar%C4%B1.md) · [Yetki Yükseltme](../Yetki_Y%C3%BCkseltme/00_Yetki_Y%C3%BCkseltme.md)). `ls -l` çıktısında büyük `S` veya `T` görürsen, altında `x` izni olmadığı anlamına gelir.
 
 ## 5. Umask Hesaplama
 Yeni oluşturulan dosya ve dizinlerin **varsayılan izinlerini** belirler. Standart değer **`022`**'dir.

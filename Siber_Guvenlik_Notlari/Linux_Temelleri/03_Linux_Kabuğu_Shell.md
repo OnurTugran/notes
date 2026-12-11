@@ -129,7 +129,7 @@ user@hackerbox:~$ printenv PATH
 
 > [!WARNING]
 > **Güvenlik notu**
-> `$PATH` sırası önemlidir. Yazma izni olan bir dizin PATH'in başında yer alırsa, aynı isimli zararlı bir program gerçek komutun yerine çalışabilir (PATH hijacking). Bkz. [Yetki Yükseltme](../Yetki%20Y%C3%BCkseltme/00_Yetki_Y%C3%BCkseltme.md).
+> `$PATH` sırası önemlidir. Yazma izni olan bir dizin PATH'in başında yer alırsa, aynı isimli zararlı bir program gerçek komutun yerine çalışabilir (PATH hijacking). Bkz. [Yetki Yükseltme](../Yetki_Y%C3%BCkseltme/00_Yetki_Y%C3%BCkseltme.md).
 
 ## 6. Komut Zincirleme Operatörleri
 Birden fazla komutu tek satırda çalıştırmak için kullanılır.

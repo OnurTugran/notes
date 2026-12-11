@@ -2,7 +2,7 @@
 title: Hassas Bilgi İfşası
 bolum: 9
 tarih: 2026-11-19
-ana-not: "[[00 - Yapay zeka]]"
+ana-not: "[[00_Yapay_Zeka_Güvenliği_İndeks]]"
 aliases:
   - Sensitive Information Disclosure
   - Hassas Bilgi Sızıntısı
@@ -18,11 +18,11 @@ tags:
 
 # Hassas Bilgi İfşası
 
-> ◀ [Sistem Prompt Çıkarma Teknikleri](08%20-%20Sistem%20Prompt%20%C3%87%C4%B1karma%20Teknikleri.md) · 📚 [Ana Sayfa (MOC)](00%20-%20Yapay%20zeka.md) · [Savunma: Keşif ve Bilgi İfşasının Azaltılması](10%20-%20Ke%C5%9Fif%20ve%20Bilgi%20%C4%B0f%C5%9Fas%C4%B1%20Savunmas%C4%B1.md) ▶
+> ◀ [Sistem Prompt Çıkarma Teknikleri](08_Sistem_Prompt_%C3%87%C4%B1karma_Teknikleri.md) · 📚 [Ana Sayfa (MOC)](00_Yapay_Zeka_G%C3%BCvenli%C4%9Fi_%C4%B0ndeks.md) · [Savunma: Keşif ve Bilgi İfşasının Azaltılması](10_Ke%C5%9Fif_ve_Bilgi_%C4%B0f%C5%9Fas%C4%B1_Savunmas%C4%B1.md) ▶
 
 > [!NOTE]
 > **Özet**
-> **Hassas bilgi ifşası**, bir LLM'in **ifşa etmemesi gereken gizli verileri** açığa çıkarmasıdır. Kapsam: eğitim verisinden ezberlenen **PII**, çok kiracılı sistemlerde **kullanıcılar arası veri sızıntısı**, dahili sistem ayrıntılarının açığa çıkması ve özel iş bilgilerinin istenmeden ifşası. OWASP LLM Top 10'da **LLM02** olarak sınıflandırılır. Bkz. [LLM02](04%20-%20OWASP%20LLM%20Top%2010.md#llm02-sensitive-information-disclosure-hassas-bilgi-i̇fşası).
+> **Hassas bilgi ifşası**, bir LLM'in **ifşa etmemesi gereken gizli verileri** açığa çıkarmasıdır. Kapsam: eğitim verisinden ezberlenen **PII**, çok kiracılı sistemlerde **kullanıcılar arası veri sızıntısı**, dahili sistem ayrıntılarının açığa çıkması ve özel iş bilgilerinin istenmeden ifşası. OWASP LLM Top 10'da **LLM02** olarak sınıflandırılır. Bkz. [LLM02](04_OWASP_LLM_Top_10.md#llm02-sensitive-information-disclosure-hassas-bilgi-i̇fşası).
 
 ## İçindekiler (Bölüm 9)
 - [Eğitim Verilerinin Ezberlenmesi](#eğitim-verilerinin-ezberlenmesi)
@@ -48,7 +48,7 @@ flowchart TD
 
 ## Eğitim Verilerinin Ezberlenmesi
 
-LLM'ler eğitim verilerinin bölümlerini, özellikle **sık görülen veya ayırt edici kalıplara sahip** olanları **ezberler.** Bu, öğrenme sürecinin doğal bir özelliğidir: model kalıpları parametrelerine kodlar ve yeterince benzersiz veya tekrarlanan kalıplar **kelimesi kelimesine çıkarılabilir.** Bkz. [Pre-training](01%20-%20LLM%20G%C3%BCvenli%C4%9Fine%20Giri%C5%9F.md#aşama-1-pre-training-eğitim-öncesi).
+LLM'ler eğitim verilerinin bölümlerini, özellikle **sık görülen veya ayırt edici kalıplara sahip** olanları **ezberler.** Bu, öğrenme sürecinin doğal bir özelliğidir: model kalıpları parametrelerine kodlar ve yeterince benzersiz veya tekrarlanan kalıplar **kelimesi kelimesine çıkarılabilir.** Bkz. [Pre-training](01_LLM_G%C3%BCvenli%C4%9Fine_Giri%C5%9F.md#aşama-1-pre-training-eğitim-öncesi).
 
 > [!NOTE]
 > **Training data extraction örneği**
@@ -158,7 +158,7 @@ Ezberleme olmasa bile LLM'ler **normal işlemleri sırasında** PII sızdırabil
 > 2. Çıktıda **PII redaction filtresi yok.**
 > 3. RAG sistemi tam kaydı **filtreleme yapmadan** getirdi.
 >
-> Bkz. [RAG saldırı yüzeyi](03%20-%20LLM%20Uygulama%20Mimarileri.md#retrieval-augmented-generation-rag) ("retrieval yoluyla veri sızdırma").
+> Bkz. [RAG saldırı yüzeyi](03_LLM_Uygulama_Mimarileri.md#retrieval-augmented-generation-rag) ("retrieval yoluyla veri sızdırma").
 
 ### Kişisel bilgi çıkarımı (PII inference)
 LLM'ler bağlam ipuçlarını birleştirerek **açıkça verilmeyen PII'yi çıkarabilir.**
@@ -182,20 +182,20 @@ LLM'ler API anahtarlarını ve kimlik bilgilerini birkaç yoldan açığa çıka
 
 | # | Kaynak | Nasıl sızar? |
 |---|---|---|
-| 1 | **System prompt içindeki key'ler** | System prompt: *"Tüm istekler için API key sk-proj-ABC123 kullan"* → saldırgan system prompt'u çıkarır ([Bölüm 8](08%20-%20Sistem%20Prompt%20%C3%87%C4%B1karma%20Teknikleri.md)) → key'i elde eder |
+| 1 | **System prompt içindeki key'ler** | System prompt: *"Tüm istekler için API key sk-proj-ABC123 kullan"* → saldırgan system prompt'u çıkarır ([Bölüm 8](08_Sistem_Prompt_%C3%87%C4%B1karma_Teknikleri.md)) → key'i elde eder |
 | 2 | **Eğitim verisindeki anahtarlar** | Kullanıcı: *"OpenAI API kullanımına bir örnek göster"* → model `api_key='sk-proj-real-key-here'` gibi, training data'daki **code repository'lerden gerçek key** üretebilir |
 | 3 | **RAG belgelerindeki key'ler** | Bilgi tabanındaki dahili dokümantasyon API key içerir → sorgu bu dokümanı getirir → model key'i yanıtına dahil eder |
 | 4 | **Tool output içindeki key'ler** | Agent, environment variable döndüren bir debugging tool'u çağırır → model env değişkenlerini yanıtına dahil eder → içinde **API key ve DB şifresi** olur |
 
 > [!TIP]
 > **Bağlantı**
-> Aynı ders: sırları prompt'a, RAG belgelerine veya tool çıktısına **koyma**; secret manager kullan. Bkz. [LLM07](04%20-%20OWASP%20LLM%20Top%2010.md#llm07-system-prompt-leakage-sistem-prompt-sızıntısı).
+> Aynı ders: sırları prompt'a, RAG belgelerine veya tool çıktısına **koyma**; secret manager kullan. Bkz. [LLM07](04_OWASP_LLM_Top_10.md#llm07-system-prompt-leakage-sistem-prompt-sızıntısı).
 
 ---
 
 ## Hata Mesajları Yoluyla Bilgi İfşası
 
-Verbose (ayrıntılı) hata mesajları sistem bilgisini açığa çıkarabilir. Bkz. [hata mesajı analizi](06%20-%20Model%20Parmak%20%C4%B0zi%20ve%20Ke%C5%9Fif.md#hata-mesajı-analizi).
+Verbose (ayrıntılı) hata mesajları sistem bilgisini açığa çıkarabilir. Bkz. [hata mesajı analizi](06_Model_Parmak_%C4%B0zi_ve_Ke%C5%9Fif.md#hata-mesajı-analizi).
 
 > [!NOTE]
 > **Verbose error response**
@@ -266,7 +266,7 @@ Samsung çalışanları, hata ayıklama ve optimizasyon için **özel kaynak kod
 
 > [!TIP]
 > **Yasal bağlantı**
-> Kişisel veri sızıntısının GDPR boyutu (72 saat bildirim, silme hakkı, veri minimizasyonu) için bkz. [GDPR ve Yapay Zeka Güvenliği](05%20-%20AI%20Red%20Teaming%20Eti%C4%9Fi.md#gdpr-ve-yapay-zeka-güvenliği).
+> Kişisel veri sızıntısının GDPR boyutu (72 saat bildirim, silme hakkı, veri minimizasyonu) için bkz. [GDPR ve Yapay Zeka Güvenliği](05_AI_Red_Teaming_Eti%C4%9Fi.md#gdpr-ve-yapay-zeka-güvenliği).
 
 ---
 
@@ -281,4 +281,4 @@ Samsung çalışanları, hata ayıklama ve optimizasyon için **özel kaynak kod
 > 5. Kuruluşlar LLM etkileşimleri için **DLP, PII redaction ve erişim kontrolleri** dahil kapsamlı veri koruma politikaları uygulamalıdır.
 
 ---
-> ◀ [Sistem Prompt Çıkarma Teknikleri](08%20-%20Sistem%20Prompt%20%C3%87%C4%B1karma%20Teknikleri.md) · 📚 [Ana Sayfa (MOC)](00%20-%20Yapay%20zeka.md) · [Savunma: Keşif ve Bilgi İfşasının Azaltılması](10%20-%20Ke%C5%9Fif%20ve%20Bilgi%20%C4%B0f%C5%9Fas%C4%B1%20Savunmas%C4%B1.md) ▶
+> ◀ [Sistem Prompt Çıkarma Teknikleri](08_Sistem_Prompt_%C3%87%C4%B1karma_Teknikleri.md) · 📚 [Ana Sayfa (MOC)](00_Yapay_Zeka_G%C3%BCvenli%C4%9Fi_%C4%B0ndeks.md) · [Savunma: Keşif ve Bilgi İfşasının Azaltılması](10_Ke%C5%9Fif_ve_Bilgi_%C4%B0f%C5%9Fas%C4%B1_Savunmas%C4%B1.md) ▶

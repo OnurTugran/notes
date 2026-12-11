@@ -2,7 +2,7 @@
 title: LLM Güvenliğine Giriş
 bolum: 1
 tarih: 2026-11-18
-ana-not: "[[00 - Yapay zeka]]"
+ana-not: "[[00_Yapay_Zeka_Güvenliği_İndeks]]"
 aliases:
   - LLM Güvenliğine Giriş
   - LLM Giriş
@@ -18,7 +18,7 @@ tags:
 
 # LLM Güvenliğine Giriş
 
-> 📚 [Ana Sayfa (MOC)](00%20-%20Yapay%20zeka.md) · [Yapay Zeka Güvenliği Neden Farklı?](02%20-%20Yapay%20Zeka%20G%C3%BCvenli%C4%9Fi%20Neden%20Farkl%C4%B1.md) ▶
+> 📚 [Ana Sayfa (MOC)](00_Yapay_Zeka_G%C3%BCvenli%C4%9Fi_%C4%B0ndeks.md) · [Yapay Zeka Güvenliği Neden Farklı?](02_Yapay_Zeka_G%C3%BCvenli%C4%9Fi_Neden_Farkl%C4%B1.md) ▶
 
 > [!NOTE]
 > **Özet**
@@ -420,4 +420,4 @@ LLM'lerin kritik uygulamalara hızla konuşlandırılması yeni ve benzeri gör�
 
 #siber-guvenlik #llm #yapay-zeka
 ---
-> 📚 [Ana Sayfa (MOC)](00%20-%20Yapay%20zeka.md) · [Yapay Zeka Güvenliği Neden Farklı?](02%20-%20Yapay%20Zeka%20G%C3%BCvenli%C4%9Fi%20Neden%20Farkl%C4%B1.md) ▶
+> 📚 [Ana Sayfa (MOC)](00_Yapay_Zeka_G%C3%BCvenli%C4%9Fi_%C4%B0ndeks.md) · [Yapay Zeka Güvenliği Neden Farklı?](02_Yapay_Zeka_G%C3%BCvenli%C4%9Fi_Neden_Farkl%C4%B1.md) ▶
