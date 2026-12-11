@@ -83,4 +83,4 @@ Bağlantı: [exploit-db.com/google-hacking-database](https://www.exploit-db.com/
 > Google Dork'un OSINT tarafı için: [OSINT: Google Dork ile Bilgi Toplama](../OSINT/04_Google_Dork_ile_Bilgi_Toplama.md). Dorklarla bulunan dizin ve dosyaları doğrulamak için: [Dizin Tarama](../Dizin_Tarama/00_Dizin_Tarama_Indeks.md)
 
 ---
-> 📚 [İndeks](00_Web_Bilgi_Toplama_%C4%B0ndeks.md) · ⬅️ [Bölüm 4](04_%C4%B0nternet_Ar%C5%9Fivi_Wayback_Machine.md)
+> 📚 [İndeks](00_Web_Bilgi_Toplama_%C4%B0ndeks.md) · ⬅️ [Bölüm 4](04_%C4%B0nternet_Ar%C5%9Fivi_Wayback_Machine.md) · ➡️ [Bölüm 6](06_Meta_Dosyalar.md)
