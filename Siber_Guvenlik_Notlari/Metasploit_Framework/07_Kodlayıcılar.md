@@ -57,7 +57,7 @@ msf6 payload(linux/x86/shell_bind_tcp) > generate -f python
 ```
 
 > [!NOTE]
-> Aynı işlem `generate` seçenekleriyle de yapılabilir: `-e` kodlayıcıyı, `-i` kaç kez kodlanacağını, `-b` kaçınılacak kötü karakterleri belirtir. Örnek: `generate -e x86/shikata_ga_nai -i 3 -b '\x00' -f python`. Tüm seçenekler için: Bölüm 5 - Payloadlar.
+> Aynı işlem `generate` seçenekleriyle de yapılabilir: `-e` kodlayıcıyı, `-i` kaç kez kodlanacağını, `-b` kaçınılacak kötü karakterleri belirtir. Örnek: `generate -e x86/shikata_ga_nai -i 3 -b '\x00' -f python`. Tüm seçenekler için: [Bölüm 5 - Payloadlar](05_Payloadlar.md).
 
 ```mermaid
 flowchart LR

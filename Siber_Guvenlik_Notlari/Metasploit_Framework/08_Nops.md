@@ -64,7 +64,7 @@ msf6 payload(linux/x86/shell_bind_tcp) > generate -n 16 -f python
 ```
 
 > [!NOTE]
-> `generate` komutunun `-n` seçeneği payload'ın önüne belirtilen uzunlukta bir NOP sled ekler. `-P` ise istenen toplam boyuta göre NOP sled uzunluğunu otomatik ayarlar. Tüm seçenekler için: Bölüm 5 - Payloadlar.
+> `generate` komutunun `-n` seçeneği payload'ın önüne belirtilen uzunlukta bir NOP sled ekler. `-P` ise istenen toplam boyuta göre NOP sled uzunluğunu otomatik ayarlar. Tüm seçenekler için: [Bölüm 5 - Payloadlar](05_Payloadlar.md).
 
 > [!WARNING]
 > Metasploit'i yalnızca izinli hedeflerde ve kendi lab ortamında kullan.
