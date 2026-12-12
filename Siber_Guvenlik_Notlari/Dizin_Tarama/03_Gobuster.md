@@ -22,6 +22,7 @@ Siber güvenlik alanında popüler bir araçtır. Web sunucularında **gizli diz
 Çalışma mantığı: Önceden belirlenmiş bir **wordlist** kullanarak hedef sitedeki olası dosya ve dizin adları için HTTP/HTTPS istekleri gönderir. Sunucunun yanıtına bakarak hangi dosya veya dizinlerin gerçekten var olduğunu ve erişilebilir olduğunu belirler.
 
 > Araca genel bakış, çalışma modları ve diğer araçlarla karşılaştırma: [Giriş](01_Giris_Dizin_Tarama.md)
+> Alt alan adı için `dns` ve `vhost` modları: [Web Bilgi Toplama - Subdomain Enumeration](../Web_Uygulamalar%C4%B1nda_Bilgi_Toplama/09_Subdomain_Enumeration.md)
 
 ## Özellikler
 

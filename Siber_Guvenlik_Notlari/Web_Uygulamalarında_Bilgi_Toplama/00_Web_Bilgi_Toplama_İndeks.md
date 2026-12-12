@@ -33,6 +33,10 @@ tags:
 | 4 | [İnternet Arşivi - Wayback Machine](04_%C4%B0nternet_Ar%C5%9Fivi_Wayback_Machine.md) | Wayback Machine nedir, kullanım alanları, arşivde gezinme, CDX arayüzü ile eski adresleri toplama |
 | 5 | [Google Dorks](05_Google_Dorks.md) | Dork nedir, temel operatörler (site, filetype, inurl, intext, intitle), sorgu kombinasyonları, Google Hacking Database (GHDB) |
 | 6 | [Meta Dosyalar](06_Meta_Dosyalar.md) | robots.txt (User-agent, Disallow, Allow), robots meta etiketi ve diğer meta etiketler, sitemap.xml, security.txt (RFC 9116), humans.txt |
+| 7 | [DNS Enumeration](07_DNS_Enumeration.md) | DNS ve kayıt türleri (A, AAAA, CNAME, MX, NS, PTR, SOA, SRV, TXT), DNSdumpster, `host`, `dig` ile kayıt sorguları ve çıktı yorumlama, `nslookup` |
+| 8 | [Diğer Keşif Araçları](08_Di%C4%9Fer_Ke%C5%9Fif_Ara%C3%A7lar%C4%B1.md) | theHarvester, Netcraft Site Report, viewdns.info, mxtoolbox.com |
+| 9 | [Subdomain Enumeration](09_Subdomain_Enumeration.md) | Gobuster `dns` modu ile alt alan adı brute force, `vhost` modu ile Host başlığı fuzzing, `--append-domain`, `--exclude-length`, sonuç doğrulama |
+| 10 | [Dosya ve Dizin Tarama](10_Dosya_ve_Dizin_Tarama.md) | Gobuster `dir` modu, `common.txt` ile dizin tarama, çıktıyı okuma, `--extensions` ile dosya/sayfa tarama |
 
 ## İlgili Notlar
 - Web'in temel yapı taşları (DNS, HTTP, sunucular): [Modern Web Nasıl Çalışır?](../Modern_Web_Nas%C4%B1l_%C3%87al%C4%B1%C5%9F%C4%B1r/00_Modern_Web_%C4%B0ndeks.md)

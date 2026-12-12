@@ -298,4 +298,4 @@ done
 > robots.txt ve site haritasından çıkan yollar; arşivden ([Bölüm 4](04_%C4%B0nternet_Ar%C5%9Fivi_Wayback_Machine.md)) ve JS dosyalarından ([Bölüm 3](03_Websitesinde_Kullan%C4%B1lan_Teknolojiler.md)) çıkan adreslerle birleştirilip [Dizin Tarama](../Dizin_Tarama/00_Dizin_Tarama_Indeks.md) ile doğrulanabilir. robots.txt'nin OSINT tarafı için: [OSINT: Web Uygulamaları ve DNS ile Bilgi Toplama](../OSINT/06_Web_Uygulamalar%C4%B1_ve_DNS_ile_Bilgi_Toplama.md)
 
 ---
-> 📚 [İndeks](00_Web_Bilgi_Toplama_%C4%B0ndeks.md) · ⬅️ [Bölüm 5](05_Google_Dorks.md)
+> 📚 [İndeks](00_Web_Bilgi_Toplama_%C4%B0ndeks.md) · ⬅️ [Bölüm 5](05_Google_Dorks.md) · ➡️ [Bölüm 7](07_DNS_Enumeration.md)
