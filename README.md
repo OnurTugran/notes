@@ -110,6 +110,7 @@ Obsidian notlarım: otomatik eşitlenen kişisel bilgi tabanı. Aşağıdaki lis
 - [Comparer](Siber_Guvenlik_Notlari/Burp_Suite/10_Comparer.md)
 - [Logger](Siber_Guvenlik_Notlari/Burp_Suite/11_Logger.md)
 - [Organizer](Siber_Guvenlik_Notlari/Burp_Suite/12_Organizer.md)
+- [Extensions](Siber_Guvenlik_Notlari/Burp_Suite/13_Extensions.md)
 
 ### [Web Hacking (SQL Injection)](Siber_Guvenlik_Notlari/Web_Hacking/00_Web_Hacking_Index.md)
 

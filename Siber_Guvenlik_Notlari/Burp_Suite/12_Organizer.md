@@ -51,4 +51,4 @@ flowchart LR
 > Community sürümünde proje kaydedilemediği için Organizer içeriği de Burp kapanınca silinir ([Bölüm 2](02_Kurulum_ve_Ba%C5%9Flarken.md)). Önemli bulguların notlarını ve isteklerini ayrıca dışarıya (ör. bu Obsidian kasasına) kaydetmek gerekir.
 
 ---
-> 📚 [İndeks](00_Burp_Suite_%C4%B0ndeks.md) · ⬅️ [Bölüm 11](11_Logger.md)
+> 📚 [İndeks](00_Burp_Suite_%C4%B0ndeks.md) · ⬅️ [Bölüm 11](11_Logger.md) · ➡️ [Bölüm 13](13_Extensions.md)

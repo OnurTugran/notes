@@ -38,6 +38,7 @@ tags:
 | 10 | [Comparer](10_Comparer.md) | Bytes ve Words modları, veri girişi, farkların görsel analizi, kullanım senaryoları (kullanıcı adı keşfi, yetki testi, kör SQLi) |
 | 11 | [Logger](11_Logger.md) | Tüm araçların trafik kaydı, Logger ve HTTP history farkı, hata ayıklamada kullanım |
 | 12 | [Organizer](12_Organizer.md) | Bulgu ve not yönetimi, Send to Organizer, not ekleme, Highlight ve Status ile sınıflandırma |
+| 13 | [Extensions](13_Extensions.md) | BApp Store ve manuel yükleme (Jython), eklenti güvenliği, sık kullanılan eklentiler (Turbo Intruder, SQLiPy, Autorize, Active Scan++, 403 Bypasser), güncelleme/kaldırma, Montoya API |
 
 ## İlgili Notlar
 - HTTP istek ve yanıtlarının yapısı: [Hypertext Transfer Protocol (HTTP)](../Modern_Web_Nas%C4%B1l_%C3%87al%C4%B1%C5%9F%C4%B1r/04_Hypertext_Transfer_Protocol_HTTP.md)
