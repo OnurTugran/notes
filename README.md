@@ -105,6 +105,11 @@ Obsidian notlarım: otomatik eşitlenen kişisel bilgi tabanı. Aşağıdaki lis
 - [Proxy](Siber_Guvenlik_Notlari/Burp_Suite/05_Proxy.md)
 - [Intruder](Siber_Guvenlik_Notlari/Burp_Suite/06_Intruder.md)
 - [Repeater](Siber_Guvenlik_Notlari/Burp_Suite/07_Repeater.md)
+- [Sequencer](Siber_Guvenlik_Notlari/Burp_Suite/08_Sequencer.md)
+- [Decoder](Siber_Guvenlik_Notlari/Burp_Suite/09_Decoder.md)
+- [Comparer](Siber_Guvenlik_Notlari/Burp_Suite/10_Comparer.md)
+- [Logger](Siber_Guvenlik_Notlari/Burp_Suite/11_Logger.md)
+- [Organizer](Siber_Guvenlik_Notlari/Burp_Suite/12_Organizer.md)
 
 ### [Web Hacking (SQL Injection)](Siber_Guvenlik_Notlari/Web_Hacking/00_Web_Hacking_Index.md)
 

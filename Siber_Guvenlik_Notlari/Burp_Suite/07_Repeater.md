@@ -83,4 +83,4 @@ Cookie: SubscriptionType=premium
 > Repeater ile gönderilen her istek hedefe gerçekten gider. Yalnızca izinli hedeflerde ve kendi lab ortamında kullan.
 
 ---
-> 📚 [İndeks](00_Burp_Suite_%C4%B0ndeks.md) · ⬅️ [Bölüm 6](06_Intruder.md)
+> 📚 [İndeks](00_Burp_Suite_%C4%B0ndeks.md) · ⬅️ [Bölüm 6](06_Intruder.md) · ➡️ [Bölüm 8](08_Sequencer.md)

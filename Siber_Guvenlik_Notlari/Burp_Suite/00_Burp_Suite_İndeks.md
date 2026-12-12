@@ -33,6 +33,11 @@ tags:
 | 5 | [Proxy](05_Proxy.md) | Proxy kavramı, Intercept (Forward, Drop, Open Browser), HTTP history, WebSockets history, Proxy settings (listeners, interception rules), harici tarayıcı, FoxyProxy, CA sertifikası |
 | 6 | [Intruder](06_Intruder.md) | Positions ve saldırı tipleri (Sniper, Battering Ram, Pitchfork, Cluster Bomb), Payloads, parola listeleri (SecLists vb.), Resource pool, Settings, sonuçları yorumlama |
 | 7 | [Repeater](07_Repeater.md) | İsteği Repeater'a gönderme, istek düzenleme (metod, URL, başlık, parametre), yanıt görünümleri, çerez manipülasyonu örneği |
+| 8 | [Sequencer](08_Sequencer.md) | Token rastgelelik analizi, veri toplama (Send to Sequencer, live capture), analiz süreci, etkili entropiyi yorumlama |
+| 9 | [Decoder](09_Decoder.md) | Kodlama, şifreleme ve hash farkı, veri girme, Smart decode, kodlama yöntemleri (URL, HTML, Base64, Hex...), hash yöntemleri (MD5, SHA...) |
+| 10 | [Comparer](10_Comparer.md) | Bytes ve Words modları, veri girişi, farkların görsel analizi, kullanım senaryoları (kullanıcı adı keşfi, yetki testi, kör SQLi) |
+| 11 | [Logger](11_Logger.md) | Tüm araçların trafik kaydı, Logger ve HTTP history farkı, hata ayıklamada kullanım |
+| 12 | [Organizer](12_Organizer.md) | Bulgu ve not yönetimi, Send to Organizer, not ekleme, Highlight ve Status ile sınıflandırma |
 
 ## İlgili Notlar
 - HTTP istek ve yanıtlarının yapısı: [Hypertext Transfer Protocol (HTTP)](../Modern_Web_Nas%C4%B1l_%C3%87al%C4%B1%C5%9F%C4%B1r/04_Hypertext_Transfer_Protocol_HTTP.md)
