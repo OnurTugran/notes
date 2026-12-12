@@ -31,6 +31,7 @@ tags:
 | 3 | [Dashboard](03_Dashboard.md) | Tarama, görev listesi, güvenlik uyarıları, görev yönetimi (New live task), Settings |
 | 4 | [Target](04_Target.md) | Site map (filtreleme, request/response, sağ tık menüsü), Scope (kapsam ekleme/çıkarma), Issue definitions |
 | 5 | [Proxy](05_Proxy.md) | Proxy kavramı, Intercept (Forward, Drop, Open Browser), HTTP history, WebSockets history, Proxy settings (listeners, interception rules), harici tarayıcı, FoxyProxy, CA sertifikası |
+| 6 | [Intruder](06_Intruder.md) | Positions ve saldırı tipleri (Sniper, Battering Ram, Pitchfork, Cluster Bomb), Payloads, parola listeleri (SecLists vb.), Resource pool, Settings, sonuçları yorumlama |
 
 ## İlgili Notlar
 - HTTP istek ve yanıtlarının yapısı: [Hypertext Transfer Protocol (HTTP)](../Modern_Web_Nas%C4%B1l_%C3%87al%C4%B1%C5%9F%C4%B1r/04_Hypertext_Transfer_Protocol_HTTP.md)

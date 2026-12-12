@@ -141,4 +141,4 @@ Adımlar tarayıcıya göre değişir:
 > Burp'ün kök sertifikasına güvenen bir tarayıcı, o sertifikayla imzalanmış **her** bağlantıya güvenir. Bu sertifikayı yalnızca **test için kullandığın tarayıcıya / profile** yükle, günlük kullandığın tarayıcıya yükleme; işin bitince kaldır. Burp'ün her kurulumu kendi benzersiz CA'sını üretir, bu dosyayı başkasıyla paylaşma.
 
 ---
-> 📚 [İndeks](00_Burp_Suite_%C4%B0ndeks.md) · ⬅️ [Bölüm 4](04_Target.md)
+> 📚 [İndeks](00_Burp_Suite_%C4%B0ndeks.md) · ⬅️ [Bölüm 4](04_Target.md) · ➡️ [Bölüm 6](06_Intruder.md)
