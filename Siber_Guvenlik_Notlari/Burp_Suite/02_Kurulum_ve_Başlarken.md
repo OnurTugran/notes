@@ -69,4 +69,4 @@ Proje türü seçildikten sonra Burp'ün modülleri ve araçları için konfigü
 Seçimden sonra **Start Burp** ile ana pencere açılır.
 
 ---
-> 📚 [İndeks](00_Burp_Suite_%C4%B0ndeks.md) · ⬅️ [Bölüm 1](01_Burp_Suite_Giri%C5%9F.md)
+> 📚 [İndeks](00_Burp_Suite_%C4%B0ndeks.md) · ⬅️ [Bölüm 1](01_Burp_Suite_Giri%C5%9F.md) · ➡️ [Bölüm 3](03_Dashboard.md)

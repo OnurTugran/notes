@@ -100,6 +100,8 @@ Obsidian notlarım: otomatik eşitlenen kişisel bilgi tabanı. Aşağıdaki lis
 
 - [Giriş](Siber_Guvenlik_Notlari/Burp_Suite/01_Burp_Suite_Giri%C5%9F.md)
 - [Kurulum ve Başlarken](Siber_Guvenlik_Notlari/Burp_Suite/02_Kurulum_ve_Ba%C5%9Flarken.md)
+- [Dashboard](Siber_Guvenlik_Notlari/Burp_Suite/03_Dashboard.md)
+- [Target](Siber_Guvenlik_Notlari/Burp_Suite/04_Target.md)
 
 ### [Web Hacking (SQL Injection)](Siber_Guvenlik_Notlari/Web_Hacking/00_Web_Hacking_Index.md)
 
