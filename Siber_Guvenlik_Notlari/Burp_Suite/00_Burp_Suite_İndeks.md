@@ -30,6 +30,7 @@ tags:
 | 2 | [Kurulum ve Başlarken](02_Kurulum_ve_Ba%C5%9Flarken.md) | İndirme ve desteklenen platformlar, proje türleri (Temporary / New / Open Existing), konfigürasyon seçenekleri |
 | 3 | [Dashboard](03_Dashboard.md) | Tarama, görev listesi, güvenlik uyarıları, görev yönetimi (New live task), Settings |
 | 4 | [Target](04_Target.md) | Site map (filtreleme, request/response, sağ tık menüsü), Scope (kapsam ekleme/çıkarma), Issue definitions |
+| 5 | [Proxy](05_Proxy.md) | Proxy kavramı, Intercept (Forward, Drop, Open Browser), HTTP history, WebSockets history, Proxy settings (listeners, interception rules), harici tarayıcı, FoxyProxy, CA sertifikası |
 
 ## İlgili Notlar
 - HTTP istek ve yanıtlarının yapısı: [Hypertext Transfer Protocol (HTTP)](../Modern_Web_Nas%C4%B1l_%C3%87al%C4%B1%C5%9F%C4%B1r/04_Hypertext_Transfer_Protocol_HTTP.md)

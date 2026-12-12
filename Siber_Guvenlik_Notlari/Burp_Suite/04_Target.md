@@ -84,4 +84,4 @@ Burp Suite'in bilgi havuzundaki **potansiyel güvenlik açıklarının listesi**
 > Issue definitions, Scanner olmayan Community sürümünde de açıktır; bir zafiyet türünü hızlıca okumak ve rapor yazarken tanım/öneri metni almak için kullanışlıdır.
 
 ---
-> 📚 [İndeks](00_Burp_Suite_%C4%B0ndeks.md) · ⬅️ [Bölüm 3](03_Dashboard.md)
+> 📚 [İndeks](00_Burp_Suite_%C4%B0ndeks.md) · ⬅️ [Bölüm 3](03_Dashboard.md) · ➡️ [Bölüm 5](05_Proxy.md)
