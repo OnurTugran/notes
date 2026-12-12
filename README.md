@@ -96,6 +96,8 @@ Obsidian notlarım: otomatik eşitlenen kişisel bilgi tabanı. Aşağıdaki lis
 - [Subdomain Enumeration](Siber_Guvenlik_Notlari/Web_Uygulamalar%C4%B1nda_Bilgi_Toplama/09_Subdomain_Enumeration.md)
 - [Dosya ve Dizin Tarama](Siber_Guvenlik_Notlari/Web_Uygulamalar%C4%B1nda_Bilgi_Toplama/10_Dosya_ve_Dizin_Tarama.md)
 
+### [Burp Suite](Siber_Guvenlik_Notlari/Burp_Suite/00_Burp_Suite_%C4%B0ndeks.md)
+
 ### [Web Hacking (SQL Injection)](Siber_Guvenlik_Notlari/Web_Hacking/00_Web_Hacking_Index.md)
 
 - [SQLi UNION Saldırıları](Siber_Guvenlik_Notlari/Web_Hacking/01.1_SQLi_Union.md)

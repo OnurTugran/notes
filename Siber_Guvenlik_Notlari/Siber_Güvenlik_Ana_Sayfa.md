@@ -22,6 +22,7 @@ tags:
 | Kablosuz ağlar | [Wi-Fi Hackleme](Wi-Fi_Hackleme/00_Wi-Fi_Hackleme_%C4%B0ndex.md) |
 | Web temelleri | [Modern Web Nasıl Çalışır?](Modern_Web_Nas%C4%B1l_%C3%87al%C4%B1%C5%9F%C4%B1r/00_Modern_Web_%C4%B0ndeks.md) |
 | Web bilgi toplama | [Web Uygulamalarında Bilgi Toplama](Web_Uygulamalar%C4%B1nda_Bilgi_Toplama/00_Web_Bilgi_Toplama_%C4%B0ndeks.md) |
+| Web proxy | [Burp Suite](Burp_Suite/00_Burp_Suite_%C4%B0ndeks.md) |
 | Web zafiyetleri | [Web Hacking / SQL Injection](Web_Hacking/00_Web_Hacking_Index.md) |
 | OWASP Top 10 | [OWASP Top 10](OWASP_Top_10/00_OWASP_Top_10_Indeks.md) |
 | Dizin tarama | [Dizin Tarama](Dizin_Tarama/00_Dizin_Tarama_Indeks.md) |
