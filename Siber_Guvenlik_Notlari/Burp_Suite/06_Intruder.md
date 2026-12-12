@@ -163,4 +163,4 @@ Bu örnekte tüm denemeler aynı **200** durum kodunu döndürdüğü için duru
 > Brute-force, hedefte hesap kilitlenmesine ve hizmet aksamasına yol açabilir ve izinsiz yapıldığında suçtur. Yalnızca izinli lab ortamlarında uygula.
 
 ---
-> 📚 [İndeks](00_Burp_Suite_%C4%B0ndeks.md) · ⬅️ [Bölüm 5](05_Proxy.md)
+> 📚 [İndeks](00_Burp_Suite_%C4%B0ndeks.md) · ⬅️ [Bölüm 5](05_Proxy.md) · ➡️ [Bölüm 7](07_Repeater.md)
