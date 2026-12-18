@@ -28,6 +28,7 @@ tags:
 | Bölüm | Not | İçerik |
 |---|---|---|
 | 1 | [Giriş](01_SQLMap_Giri%C5%9F.md) | Özellikler, entegrasyonlar, bağımlılıklar, kurulum ve kullanım |
+| 2 | [SQL Temelleri](02_SQL_Temelleri.md) | Veritabanı, tablo, temel komutlar, WHERE, anahtarlar ve SQL güvenliği |
 
 ## İlgili Notlar
 - SQL injection temelleri ve teknikleri: [Web Hacking / SQL Injection](../Web_Hacking/00_Web_Hacking_Index.md)
