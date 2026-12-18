@@ -1,0 +1,36 @@
+---
+title: "SQLMap (İndeks)"
+ana-not: "[[Siber_Güvenlik_Ana_Sayfa]]"
+tarih: 2026-12-18
+aliases:
+  - SQLMap
+  - sqlmap
+tags:
+  - siber-guvenlik
+  - web
+  - sql-injection
+  - sqlmap
+  - moc
+---
+
+# SQLMap
+
+> 📚 [Ana Sayfa](../Siber_G%C3%BCvenlik_Ana_Sayfa.md)
+
+> [!NOTE]
+> **Bu klasör**
+> SQLMap notları. Bölümler geldikçe eklenir.
+
+> [!WARNING]
+> **Yasal uyarı**
+> Yalnızca izinli hedeflerde ve kendi lab ortamında kullan.
+
+| Bölüm | Not | İçerik |
+|---|---|---|
+| 1 | [Giriş](01_SQLMap_Giri%C5%9F.md) | Özellikler, entegrasyonlar, bağımlılıklar, kurulum ve kullanım |
+
+## İlgili Notlar
+- SQL injection temelleri ve teknikleri: [Web Hacking / SQL Injection](../Web_Hacking/00_Web_Hacking_Index.md)
+- Injection kategorisi: [OWASP A05 Injection](../OWASP_Top_10/06_A05_Injection.md)
+- İstekleri yakalamak (sqlmap'e `-r` ile verilecek istek dosyası): [Burp Suite - Proxy](../Burp_Suite/05_Proxy.md)
+- Veritabanı sunucuları ve portları: [Veri Tabanı Sunucusu](../Modern_Web_Nas%C4%B1l_%C3%87al%C4%B1%C5%9F%C4%B1r/07_Veri_Taban%C4%B1_Sunucusu.md)

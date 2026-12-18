@@ -122,6 +122,21 @@ Obsidian notlarım: otomatik eşitlenen kişisel bilgi tabanı. Aşağıdaki lis
 - [Farklı Bağlamlarda SQL Injection](Siber_Guvenlik_Notlari/Web_Hacking/01.6_Farkl%C4%B1_Ba%C4%9Flamlarda_SQLi.md)
 - [SQL Injection Temelleri](Siber_Guvenlik_Notlari/Web_Hacking/01_SQL_Injection_Temelleri.md)
 
+### [SQLMap](Siber_Guvenlik_Notlari/SQLMap/00_SQLMap_%C4%B0ndeks.md)
+
+- [Bölüm 1 - Giriş](Siber_Guvenlik_Notlari/SQLMap/01_SQLMap_Giri%C5%9F.md)
+
+### [Cross-Site Scripting (XSS)](Siber_Guvenlik_Notlari/XSS/00_XSS_%C4%B0ndeks.md)
+
+- [Giriş](Siber_Guvenlik_Notlari/XSS/01_XSS_Giri%C5%9F.md)
+- [Reflected XSS](Siber_Guvenlik_Notlari/XSS/02_Reflected_XSS.md)
+- [Stored XSS](Siber_Guvenlik_Notlari/XSS/03_Stored_XSS.md)
+- [DOM-based XSS](Siber_Guvenlik_Notlari/XSS/04_DOM_Based_XSS.md)
+- [Blind XSS](Siber_Guvenlik_Notlari/XSS/05_Blind_XSS.md)
+- [Sık Kullanılan XSS Payload Listesi](Siber_Guvenlik_Notlari/XSS/06_S%C4%B1k_Kullan%C4%B1lan_XSS_Payload_Listesi.md)
+- [Oturum Ele Geçirme Saldırısı](Siber_Guvenlik_Notlari/XSS/07_Oturum_Ele_Ge%C3%A7irme.md)
+- [XSS Zafiyeti Tarama Araçları](Siber_Guvenlik_Notlari/XSS/08_XSS_Zafiyeti_Tarama_Ara%C3%A7lar%C4%B1.md)
+
 ### [OWASP Top 10 (2025)](Siber_Guvenlik_Notlari/OWASP_Top_10/00_OWASP_Top_10_Indeks.md)
 
 - [Giriş: OWASP ve Top 10](Siber_Guvenlik_Notlari/OWASP_Top_10/01_Giris_OWASP_Top_10.md)
