@@ -29,6 +29,12 @@ tags:
 |---|---|---|
 | 1 | [Giriş](01_SQLMap_Giri%C5%9F.md) | Özellikler, entegrasyonlar, bağımlılıklar, kurulum ve kullanım |
 | 2 | [SQL Temelleri](02_SQL_Temelleri.md) | Veritabanı, tablo, temel komutlar, WHERE, anahtarlar ve SQL güvenliği |
+| 3 | [SQL Injection](03_SQL_Injection.md) | Nasıl çalışır, tespit (AND 1=1 / 1=2), enjeksiyon türleri ve korunma yöntemleri |
+| 4 | [SQLMap Temel Kullanımı](04_SQLMap_Temel_Kullanimi.md) | Yardım menüsü, temel parametreler, GET ve POST üzerinden ilk tarama |
+| 5 | [Bilgi Toplama](05_SQLMap_Bilgi_Toplama.md) | Kullanıcı, veritabanı, hash, tablo, sütun, veri çekme ve diğer parametreler |
+| 6 | [Yaygın Saldırı Teknikleri](06_Yaygin_Saldiri_Teknikleri.md) | --technique (BEUSTQ): Boolean, Error, UNION, Stacked, Time-based, Inline ve Out-of-band |
+| 7 | [Gelişmiş Özellikler](07_SQLMap_Gelismis_Ozellikleri.md) | İstek dosyası (-r), POST, oturum, özel sorgular, HTTP parametreleri, Tor/proxy, işletim sistemi erişimi |
+| 8 | [Enjeksiyon Noktaları ve Filtre Atlatma](08_Enjeksiyon_Noktalari_ve_Filtre_Atlatma.md) | Çerez/başlık/JSON noktaları, `*` işareti, second-order, --forms, tamper betikleri |
 
 ## İlgili Notlar
 - SQL injection temelleri ve teknikleri: [Web Hacking / SQL Injection](../Web_Hacking/00_Web_Hacking_Index.md)
