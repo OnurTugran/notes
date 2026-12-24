@@ -68,4 +68,4 @@ Dosya yükleme zafiyetleri, çeşitli uygulamalarda ve sistemlerde bulunabilir. 
 > `.phtml` veya `.php5` gibi uzantılar yalnızca sunucu onları PHP olarak çalıştıracak şekilde ayarlıysa işe yarar. Sunucu ayarının etkisi için: [Web Sunucusu](../Modern_Web_Nas%C4%B1l_%C3%87al%C4%B1%C5%9F%C4%B1r/08_Web_Sunucusu.md).
 
 ---
-> 📚 [İndeks](00_Unrestricted_File_Upload_%C4%B0ndeks.md)
+> 📚 [İndeks](00_Unrestricted_File_Upload_%C4%B0ndeks.md) · ➡️ [Bölüm 2](02_Shell_Temelleri.md)

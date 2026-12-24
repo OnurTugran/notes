@@ -155,6 +155,7 @@ Obsidian notlarım: otomatik eşitlenen kişisel bilgi tabanı. Aşağıdaki lis
 ### [Unrestricted File Upload](Siber_Guvenlik_Notlari/Unrestricted_File_Upload/00_Unrestricted_File_Upload_%C4%B0ndeks.md)
 
 - [Bölüm 1 - Giriş](Siber_Guvenlik_Notlari/Unrestricted_File_Upload/01_Unrestricted_File_Upload_Giri%C5%9F.md)
+- [Bölüm 2 - Shell Temelleri](Siber_Guvenlik_Notlari/Unrestricted_File_Upload/02_Shell_Temelleri.md)
 
 ### [OWASP Top 10 (2025)](Siber_Guvenlik_Notlari/OWASP_Top_10/00_OWASP_Top_10_Indeks.md)
 
