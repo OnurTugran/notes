@@ -33,6 +33,11 @@ tags:
 | 5 | [Özel Karakterler](05_%C3%96zel_Karakterler.md) | SQL özel karakterleri, yorum satırları (`--`, `#`, `/* */`) ve veritabanı farkları |
 | 6 | [SQL Injection'a Giriş, Türleri ve Login Bypass](06_SQL_Injection_Zafiyet_T%C3%BCrleri_Login_Bypass.md) | Zafiyet sebepleri, In-Band / Out-of-Band / Blind türleri, login bypass ve payload tablosu, güvenlik önerisi |
 | 7 | [UNION Based SQL Injection](07_UNION_Based_SQL_Injection.md) | Sütun sayısı bulma, veri çıkarma, bilgi toplama fonksiyonları, information_schema ile tablo ve sütun bulma |
+| 8 | [Error Based SQL Injection](08_Error_Based_SQL_Injection.md) | Hata mesajlarıyla veri sızdırma, EXTRACTVALUE / UPDATEXML, MSSQL ve PostgreSQL örnekleri |
+| 9 | [Boolean Based SQL Injection](09_Boolean_Based_SQL_Injection.md) | Doğru/yanlış yanıt farkıyla veri çıkarma, LENGTH / SUBSTRING / ASCII örnekleri |
+| 10 | [Time Based SQL Injection](10_Time_Based_SQL_Injection.md) | Gecikme farkıyla veri çıkarma, SLEEP / WAITFOR / pg_sleep, dikkat edilecekler |
+| 11 | [Stacked Queries, Out-of-Band ve Second-Order](11_Stacked_Queries_Out-of-Band_Second-Order.md) | Yığılmış sorgular, DNS ile veri sızdırma, ikinci dereceden SQL Injection |
+| 12 | [SQL Injection'dan Korunma Yöntemleri](12_SQL_Injection_Korunma_Y%C3%B6ntemleri.md) | Parametrik sorgular, girdi doğrulama, minimum izin, hata mesajları, güncelleme, WAF, tek başına yetersiz yöntemler |
 
 ## İlgili Notlar
 - Önceki SQL Injection notları (UNION, Blind, Error-Based, Time-Based, OAST): [Web Hacking / SQL Injection](../Web_Hacking/00_Web_Hacking_Index.md)

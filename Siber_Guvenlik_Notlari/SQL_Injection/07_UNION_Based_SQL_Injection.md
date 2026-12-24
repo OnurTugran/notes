@@ -118,4 +118,4 @@ Bir sütuna birden fazla değer sığdırmak için CONCAT(username,':',password)
 > Aynı konunun daha ayrıntılı işlenişi: [SQLi UNION Saldırıları](../Web_Hacking/01.1_SQLi_Union.md).
 
 ---
-> 📚 [İndeks](00_SQL_Injection_%C4%B0ndeks.md) · ⬅️ [Bölüm 6](06_SQL_Injection_Zafiyet_T%C3%BCrleri_Login_Bypass.md)
+> 📚 [İndeks](00_SQL_Injection_%C4%B0ndeks.md) · ⬅️ [Bölüm 6](06_SQL_Injection_Zafiyet_T%C3%BCrleri_Login_Bypass.md) · ➡️ [Bölüm 8](08_Error_Based_SQL_Injection.md)
