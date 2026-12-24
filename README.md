@@ -152,6 +152,8 @@ Obsidian notlarım: otomatik eşitlenen kişisel bilgi tabanı. Aşağıdaki lis
 - [Oturum Ele Geçirme Saldırısı](Siber_Guvenlik_Notlari/XSS/07_Oturum_Ele_Ge%C3%A7irme.md)
 - [XSS Zafiyeti Tarama Araçları](Siber_Guvenlik_Notlari/XSS/08_XSS_Zafiyeti_Tarama_Ara%C3%A7lar%C4%B1.md)
 
+### [Unrestricted File Upload](Siber_Guvenlik_Notlari/Unrestricted_File_Upload/00_Unrestricted_File_Upload_%C4%B0ndeks.md)
+
 ### [OWASP Top 10 (2025)](Siber_Guvenlik_Notlari/OWASP_Top_10/00_OWASP_Top_10_Indeks.md)
 
 - [Giriş: OWASP ve Top 10](Siber_Guvenlik_Notlari/OWASP_Top_10/01_Giris_OWASP_Top_10.md)
