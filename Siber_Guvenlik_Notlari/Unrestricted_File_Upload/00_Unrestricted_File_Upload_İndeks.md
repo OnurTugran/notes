@@ -28,6 +28,7 @@ tags:
 
 | Bölüm | Not | İçerik |
 |---|---|---|
+| 1 | [Giriş](01_Unrestricted_File_Upload_Giri%C5%9F.md) | Unrestricted File Upload nedir, çalışma mekanizması, etkileri, temel kavramlar (web shell, MIME type, uzantı, beyaz/kara liste), örnek senaryolar |
 
 ## İlgili Notlar
 - Dosya yükleme isteğinin yapısı: [HTTP](../Modern_Web_Nas%C4%B1l_%C3%87al%C4%B1%C5%9F%C4%B1r/04_Hypertext_Transfer_Protocol_HTTP.md)
