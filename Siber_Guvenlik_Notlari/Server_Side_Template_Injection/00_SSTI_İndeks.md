@@ -32,6 +32,9 @@ tags:
 | 2 | [Zafiyetin Tespiti ve Tanımlanması](02_SSTI_Tespit_ve_Tan%C4%B1mlama.md) | `{{7*7}}` ile tespit, olası yanıtlar, şablon motorunu tanımlama akışı ve payload tablosu, SSTI aranacak yerler |
 | 3 | [Zafiyetin Sömürülmesi](03_SSTI_S%C3%B6m%C3%BCr%C3%BC.md) | Bağlamı inceleme, `config` ve `SECRET_KEY` okuma, metot çağırma, sandbox'tan kaçış ve dosya okuma |
 | 4 | [Uzaktan Kod Çalıştırmaya (RCE) Yükseltme](04_SSTI_RCE.md) | Jinja2, Twig, Freemarker, Razor ve Pug ile komut çalıştırma, SSTI üzerinden reverse shell alma |
+| 5 | [Zafiyetli Kod Örnekleri](05_SSTI_Zafiyetli_Kod_%C3%96rnekleri.md) | Flask/Jinja2 ve Twig için zafiyetli ve güvenli kod, zafiyetin sebebi |
+| 6 | [Araçlar ve Kaynaklar](06_SSTI_Ara%C3%A7lar_ve_Kaynaklar.md) | Tplmap, SSTImap, Burp Suite, PayloadsAllTheThings, Template Injection Table |
+| 7 | [Önleme ve Korunma Yöntemleri](07_SSTI_Korunma_Y%C3%B6ntemleri.md) | Veriyi şablondan ayırma, sandbox (Twig örneği), logic-less motorlar, girdi doğrulama |
 
 ## İlgili Notlar
 - Injection kategorisi: [OWASP A05 Injection](../OWASP_Top_10/06_A05_Injection.md)

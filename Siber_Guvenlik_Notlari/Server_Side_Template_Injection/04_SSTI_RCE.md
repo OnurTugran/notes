@@ -185,4 +185,4 @@ Bu payload gönderildiğinde, zafiyetli sunucu saldırganın makinesindeki 4444 
 > - Netcat dinleyicisi ve reverse shell payload'larının ayrıntılı anlatımı: [Command Injection - Reverse Shell](../Command_Injection/05_Command_Injection_Reverse_Shell.md).
 
 ---
-> 📚 [İndeks](00_SSTI_%C4%B0ndeks.md) · ⬅️ [Bölüm 3](03_SSTI_S%C3%B6m%C3%BCr%C3%BC.md)
+> 📚 [İndeks](00_SSTI_%C4%B0ndeks.md) · ⬅️ [Bölüm 3](03_SSTI_S%C3%B6m%C3%BCr%C3%BC.md) · ➡️ [Bölüm 5](05_SSTI_Zafiyetli_Kod_%C3%96rnekleri.md)
