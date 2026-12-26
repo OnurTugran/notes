@@ -31,6 +31,7 @@ tags:
 | 1 | [Giriş](01_Command_Injection_Giri%C5%9F.md) | Command Injection nedir, çalışma mekanizması, etkileri, temel kavramlar (shell, bind/reverse shell, payload, girdi doğrulama, beyaz/kara liste) |
 | 2 | [Shell Temelleri](02_Command_Injection_Shell_Temelleri.md) | Linux ve Windows'ta sık kullanılan komutlar, shell operatörleri (pipe, yönlendirme, `;`, `&&`, `&`, komut değiştirme, gruplama) |
 | 3 | [Result-based Command Injection](03_Result-based_Command_Injection.md) | Çıktısı görünen komut enjeksiyonu, DNS Lookup örneği ve payload'lar, zafiyetli ve güvenli PHP kodu (`escapeshellarg`) |
+| 4 | [Blind Command Injection](04_Blind_Command_Injection.md) | Çıktısı görünmeyen komut enjeksiyonu, `sleep` ile yanıt süresinden tespit, `User-Agent` örneği, zafiyetli ve güvenli PHP kodu |
 
 ## İlgili Notlar
 - Injection kategorisi ve kısa bir command injection örneği: [OWASP A05 Injection](../OWASP_Top_10/06_A05_Injection.md)

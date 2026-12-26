@@ -154,4 +154,4 @@ Bu kodda, `escapeshellarg()` fonksiyonu kullanılarak kullanıcı girdisi işlet
 > - **Çıktı boş gelirse:** `exec()` yalnızca standart çıktıyı döndürür, hata mesajları görünmez. Hataları da görmek için komutun sonuna `2>&1` eklenir.
 
 ---
-> 📚 [İndeks](00_Command_Injection_%C4%B0ndeks.md) · ⬅️ [Bölüm 2](02_Command_Injection_Shell_Temelleri.md)
+> 📚 [İndeks](00_Command_Injection_%C4%B0ndeks.md) · ⬅️ [Bölüm 2](02_Command_Injection_Shell_Temelleri.md) · ➡️ [Bölüm 4](04_Blind_Command_Injection.md)
