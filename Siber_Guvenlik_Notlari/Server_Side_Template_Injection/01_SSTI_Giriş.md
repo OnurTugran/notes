@@ -69,4 +69,4 @@ SSTI zafiyetinin etkileri, kullanılan şablon motoruna ve uygulamanın yapılan
 > - **XSS'ten farkı:** XSS'te enjekte edilen kod kurbanın tarayıcısında, SSTI'da ise sunucuda çalışır: [XSS](../XSS/00_XSS_%C4%B0ndeks.md).
 
 ---
-> 📚 [İndeks](00_SSTI_%C4%B0ndeks.md)
+> 📚 [İndeks](00_SSTI_%C4%B0ndeks.md) · ➡️ [Bölüm 2](02_SSTI_Tespit_ve_Tan%C4%B1mlama.md)
