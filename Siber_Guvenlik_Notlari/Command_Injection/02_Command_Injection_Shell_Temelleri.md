@@ -92,4 +92,4 @@ Shell operatörleri, komutların nasıl işleneceğini ve yönlendirileceğini b
 > - Komut tablolarıyla ilgili ek bilgiler (`ifconfig`, `copy`, `timeout`): [Unrestricted File Upload - Shell Temelleri](../Unrestricted_File_Upload/02_Shell_Temelleri.md).
 
 ---
-> 📚 [İndeks](00_Command_Injection_%C4%B0ndeks.md) · ⬅️ [Bölüm 1](01_Command_Injection_Giri%C5%9F.md)
+> 📚 [İndeks](00_Command_Injection_%C4%B0ndeks.md) · ⬅️ [Bölüm 1](01_Command_Injection_Giri%C5%9F.md) · ➡️ [Bölüm 3](03_Result-based_Command_Injection.md)
