@@ -69,4 +69,4 @@ Unrestricted File Upload saldırılarına karşı savunma ve istismar teknikleri
 > - Linux komutlarının ayrıntılı anlatımı: [Linux Komutları](../Linux_Komutlar%C4%B1/00_Linux_Komutlar%C4%B1.md).
 
 ---
-> 📚 [İndeks](00_Unrestricted_File_Upload_%C4%B0ndeks.md) · ⬅️ [Bölüm 1](01_Unrestricted_File_Upload_Giri%C5%9F.md)
+> 📚 [İndeks](00_Unrestricted_File_Upload_%C4%B0ndeks.md) · ⬅️ [Bölüm 1](01_Unrestricted_File_Upload_Giri%C5%9F.md) · ➡️ [Bölüm 3](03_Zafiyeti_Tespit_Etmek.md)
