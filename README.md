@@ -167,6 +167,8 @@ Obsidian notlarım: otomatik eşitlenen kişisel bilgi tabanı. Aşağıdaki lis
 - [Bölüm 3 - Result-based Command Injection](Siber_Guvenlik_Notlari/Command_Injection/03_Result-based_Command_Injection.md)
 - [Bölüm 4 - Blind Command Injection](Siber_Guvenlik_Notlari/Command_Injection/04_Blind_Command_Injection.md)
 - [Bölüm 5 - Command Injection ile Reverse Shell Almak](Siber_Guvenlik_Notlari/Command_Injection/05_Command_Injection_Reverse_Shell.md)
+- [Bölüm 6 - Filtre Atlatma Teknikleri](Siber_Guvenlik_Notlari/Command_Injection/06_Command_Injection_Filtre_Atlatma.md)
+- [Bölüm 7 - Command Injection Zafiyeti Tarama Araçları](Siber_Guvenlik_Notlari/Command_Injection/07_Command_Injection_Tarama_Ara%C3%A7lar%C4%B1.md)
 
 ### [OWASP Top 10 (2025)](Siber_Guvenlik_Notlari/OWASP_Top_10/00_OWASP_Top_10_Indeks.md)
 

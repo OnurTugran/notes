@@ -33,6 +33,8 @@ tags:
 | 3 | [Result-based Command Injection](03_Result-based_Command_Injection.md) | Çıktısı görünen komut enjeksiyonu, DNS Lookup örneği ve payload'lar, zafiyetli ve güvenli PHP kodu (`escapeshellarg`) |
 | 4 | [Blind Command Injection](04_Blind_Command_Injection.md) | Çıktısı görünmeyen komut enjeksiyonu, `sleep` ile yanıt süresinden tespit, `User-Agent` örneği, zafiyetli ve güvenli PHP kodu |
 | 5 | [Command Injection ile Reverse Shell Almak](05_Command_Injection_Reverse_Shell.md) | Reverse shell mantığı, netcat ile dinleme, `nc` ve `bash` payload'ları, farklı diller için reverse shell payload'ları |
+| 6 | [Filtre Atlatma Teknikleri](06_Command_Injection_Filtre_Atlatma.md) | Boşluk (`${IFS}`), tırnak, `$()` ve backtick ile kelime bölme, alternatif ayırıcılar (`%0a`), değişkenle komut kurma, teknikleri birleştirmek |
+| 7 | [Command Injection Zafiyeti Tarama Araçları](07_Command_Injection_Tarama_Ara%C3%A7lar%C4%B1.md) | Commix: özellikleri, kurulumu, temel kullanımı ve parametreleri |
 
 ## İlgili Notlar
 - Injection kategorisi ve kısa bir command injection örneği: [OWASP A05 Injection](../OWASP_Top_10/06_A05_Injection.md)
