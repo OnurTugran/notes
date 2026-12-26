@@ -122,4 +122,4 @@ Bu örnekte `%25`, `%` işaretinin kodlanmış hâlidir. İlk çözmede `%252e` 
 > **Savunma tarafı:** `../` silmek yerine, dosya yolu `realpath()` ile çözülüp sonucun izin verilen klasörün içinde olup olmadığına bakılmalı ya da [Bölüm 1](01_File_Inclusion_Giri%C5%9F.md)'deki gibi beyaz liste kullanılmalıdır.
 
 ---
-> 📚 [İndeks](00_File_Inclusion_%C4%B0ndeks.md) · ⬅️ [Bölüm 2](02_Local_File_Inclusion_LFI.md)
+> 📚 [İndeks](00_File_Inclusion_%C4%B0ndeks.md) · ⬅️ [Bölüm 2](02_Local_File_Inclusion_LFI.md) · ➡️ [Bölüm 4](04_Remote_File_Inclusion_RFI.md)

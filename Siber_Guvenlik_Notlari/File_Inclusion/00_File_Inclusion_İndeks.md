@@ -32,6 +32,10 @@ tags:
 |---|---|---|
 | 1 | [Giriş](01_File_Inclusion_Giri%C5%9F.md) | File Inclusion nedir, LFI ve RFI, nedenleri, örnek PHP kodu, riskleri, korunma yöntemleri |
 | 2 | [Local File Inclusion (LFI)](02_Local_File_Inclusion_LFI.md) | LFI mantığı ve `../`, hassas dosya okuma, log dosyaları, log poisoning ile kod çalıştırma, `php://filter` ile kaynak kod okuma |
+| 3 | [Bypass Yöntemleri](03_LFI_Bypass_Y%C3%B6ntemleri.md) | `....//` ile filtre atlatma, URL kodlama ve çift kodlama, izin verilen yol (regex) atlatma, null byte |
+| 4 | [Remote File Inclusion (RFI)](04_Remote_File_Inclusion_RFI.md) | RFI mantığı, LFI ile farkları, `allow_url_include`, uzaktan web shell dahil etme, kimlik bilgisi çalma |
+| 5 | [Uygulama](05_LFI_Uygulama.md) | `page` parametresi üzerinden LFI tespiti ve `/etc/passwd` okuma |
+| 6 | [Önleme Yöntemleri](06_File_Inclusion_%C3%96nleme_Y%C3%B6ntemleri.md) | Girdi doğrulama, `realpath()`, dahil etme kısıtlamaları, dosya izinleri, kod inceleme, WAF |
 
 ## İlgili Notlar
 - File Inclusion ve Directory Traversal kavramlarının kısa tanımı: [Unrestricted File Upload - Giriş](../Unrestricted_File_Upload/01_Unrestricted_File_Upload_Giri%C5%9F.md)

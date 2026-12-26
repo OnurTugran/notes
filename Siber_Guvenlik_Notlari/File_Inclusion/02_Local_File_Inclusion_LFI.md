@@ -118,4 +118,4 @@ echo "hello world";
 > - **Kod `.php` uzantısını kendisi ekliyorsa** (`include($file . '.php')`), `php://filter` payload'ında uzantı yazılmaz: `resource=home`
 
 ---
-> 📚 [İndeks](00_File_Inclusion_%C4%B0ndeks.md) · ⬅️ [Bölüm 1](01_File_Inclusion_Giri%C5%9F.md)
+> 📚 [İndeks](00_File_Inclusion_%C4%B0ndeks.md) · ⬅️ [Bölüm 1](01_File_Inclusion_Giri%C5%9F.md) · ➡️ [Bölüm 3](03_LFI_Bypass_Y%C3%B6ntemleri.md)
