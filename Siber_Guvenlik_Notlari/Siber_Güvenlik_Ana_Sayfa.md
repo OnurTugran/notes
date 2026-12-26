@@ -28,6 +28,7 @@ tags:
 | SQL injection aracı | [SQLMap](SQLMap/00_SQLMap_%C4%B0ndeks.md) |
 | Web zafiyetleri (XSS) | [Cross-Site Scripting (XSS)](XSS/00_XSS_%C4%B0ndeks.md) |
 | Web zafiyetleri (dosya yükleme) | [Unrestricted File Upload](Unrestricted_File_Upload/00_Unrestricted_File_Upload_%C4%B0ndeks.md) |
+| Web zafiyetleri (komut enjeksiyonu) | [Command Injection](Command_Injection/00_Command_Injection_%C4%B0ndeks.md) |
 | OWASP Top 10 | [OWASP Top 10](OWASP_Top_10/00_OWASP_Top_10_Indeks.md) |
 | Dizin tarama | [Dizin Tarama](Dizin_Tarama/00_Dizin_Tarama_Indeks.md) |
 | CMS | [WordPress Pentest](WordPress/00_WordPress_%C4%B0ndeks.md) |

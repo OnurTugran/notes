@@ -1,0 +1,36 @@
+---
+title: "Command Injection (İndeks)"
+ana-not: "[[Siber_Güvenlik_Ana_Sayfa]]"
+tarih: 2026-12-26
+aliases:
+  - Command Injection
+  - OS Command Injection
+  - Komut Enjeksiyonu
+tags:
+  - siber-guvenlik
+  - web
+  - command-injection
+  - moc
+---
+
+# Command Injection
+
+> 📚 [Ana Sayfa](../Siber_G%C3%BCvenlik_Ana_Sayfa.md)
+
+> [!NOTE]
+> **Bu klasör**
+> Command Injection dersi notları. Bölümler geldikçe eklenir.
+> Kaynak: [Siber Vatan Atölye](https://atolye.sibervatan.org/trainings/command-injection)
+
+> [!WARNING]
+> **Yasal uyarı**
+> Yalnızca izinli hedeflerde ve kendi lab ortamında dene.
+
+| Bölüm | Not | İçerik |
+|---|---|---|
+
+## İlgili Notlar
+- Injection kategorisi ve kısa bir command injection örneği: [OWASP A05 Injection](../OWASP_Top_10/06_A05_Injection.md)
+- Linux ve Windows shell komutları: [Shell Temelleri](../Unrestricted_File_Upload/02_Shell_Temelleri.md)
+- Linux komutlarının ayrıntılı anlatımı: [Linux Komutları](../Linux_Komutlar%C4%B1/00_Linux_Komutlar%C4%B1.md)
+- İstekleri yakalayıp değiştirmek: [Burp Suite - Repeater](../Burp_Suite/07_Repeater.md)
