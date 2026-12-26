@@ -180,6 +180,8 @@ Obsidian notlarım: otomatik eşitlenen kişisel bilgi tabanı. Aşağıdaki lis
 - [Bölüm 6 - Araçlar ve Kaynaklar](Siber_Guvenlik_Notlari/Server_Side_Template_Injection/06_SSTI_Ara%C3%A7lar_ve_Kaynaklar.md)
 - [Bölüm 7 - Önleme ve Korunma Yöntemleri](Siber_Guvenlik_Notlari/Server_Side_Template_Injection/07_SSTI_Korunma_Y%C3%B6ntemleri.md)
 
+### [File Inclusion (LFI/RFI)](Siber_Guvenlik_Notlari/File_Inclusion/00_File_Inclusion_%C4%B0ndeks.md)
+
 ### [OWASP Top 10 (2025)](Siber_Guvenlik_Notlari/OWASP_Top_10/00_OWASP_Top_10_Indeks.md)
 
 - [Giriş: OWASP ve Top 10](Siber_Guvenlik_Notlari/OWASP_Top_10/01_Giris_OWASP_Top_10.md)
