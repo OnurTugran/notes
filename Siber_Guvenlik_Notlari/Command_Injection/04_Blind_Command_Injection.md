@@ -116,4 +116,4 @@ Bu düzenleme ile `User-Agent` başlığı `escapeshellarg` fonksiyonu kullanıl
 > - **Daha sağlam çözüm:** Log yazmak için shell komutu gerekmez. PHP'de `file_put_contents('./logs/user_agent.log', $userAgent . PHP_EOL, FILE_APPEND | LOCK_EX);` aynı işi girdiyi shell'e göndermeden yapar.
 
 ---
-> 📚 [İndeks](00_Command_Injection_%C4%B0ndeks.md) · ⬅️ [Bölüm 3](03_Result-based_Command_Injection.md)
+> 📚 [İndeks](00_Command_Injection_%C4%B0ndeks.md) · ⬅️ [Bölüm 3](03_Result-based_Command_Injection.md) · ➡️ [Bölüm 5](05_Command_Injection_Reverse_Shell.md)
