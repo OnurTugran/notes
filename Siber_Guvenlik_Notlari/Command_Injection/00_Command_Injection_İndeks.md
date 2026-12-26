@@ -28,6 +28,8 @@ tags:
 
 | Bölüm | Not | İçerik |
 |---|---|---|
+| 1 | [Giriş](01_Command_Injection_Giri%C5%9F.md) | Command Injection nedir, çalışma mekanizması, etkileri, temel kavramlar (shell, bind/reverse shell, payload, girdi doğrulama, beyaz/kara liste) |
+| 2 | [Shell Temelleri](02_Command_Injection_Shell_Temelleri.md) | Linux ve Windows'ta sık kullanılan komutlar, shell operatörleri (pipe, yönlendirme, `;`, `&&`, `&`, komut değiştirme, gruplama) |
 
 ## İlgili Notlar
 - Injection kategorisi ve kısa bir command injection örneği: [OWASP A05 Injection](../OWASP_Top_10/06_A05_Injection.md)

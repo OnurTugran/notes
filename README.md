@@ -162,6 +162,9 @@ Obsidian notlarım: otomatik eşitlenen kişisel bilgi tabanı. Aşağıdaki lis
 
 ### [Command Injection](Siber_Guvenlik_Notlari/Command_Injection/00_Command_Injection_%C4%B0ndeks.md)
 
+- [Bölüm 1 - Giriş](Siber_Guvenlik_Notlari/Command_Injection/01_Command_Injection_Giri%C5%9F.md)
+- [Bölüm 2 - Shell Temelleri](Siber_Guvenlik_Notlari/Command_Injection/02_Command_Injection_Shell_Temelleri.md)
+
 ### [OWASP Top 10 (2025)](Siber_Guvenlik_Notlari/OWASP_Top_10/00_OWASP_Top_10_Indeks.md)
 
 - [Giriş: OWASP ve Top 10](Siber_Guvenlik_Notlari/OWASP_Top_10/01_Giris_OWASP_Top_10.md)

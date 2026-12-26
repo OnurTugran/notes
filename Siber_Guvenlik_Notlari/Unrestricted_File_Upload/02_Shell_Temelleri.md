@@ -67,6 +67,7 @@ Unrestricted File Upload saldırılarına karşı savunma ve istismar teknikleri
 > - Windows'ta `copy` bir dizin verildiğinde yalnızca içindeki dosyaları kopyalar. Alt dizinlerle birlikte kopyalamak için `xcopy /E` veya `robocopy /E` kullanılır.
 > - Web shell gibi etkileşimsiz ortamlarda `timeout` hata verebilir. Bekletmek için `ping -n 6 127.0.0.1` (yaklaşık 5 saniye) kullanılabilir.
 > - Linux komutlarının ayrıntılı anlatımı: [Linux Komutları](../Linux_Komutlar%C4%B1/00_Linux_Komutlar%C4%B1.md).
+> - Shell operatörleri (pipe, yönlendirme, `;`, `&&`): [Command Injection - Shell Temelleri](../Command_Injection/02_Command_Injection_Shell_Temelleri.md).
 
 ---
 > 📚 [İndeks](00_Unrestricted_File_Upload_%C4%B0ndeks.md) · ⬅️ [Bölüm 1](01_Unrestricted_File_Upload_Giri%C5%9F.md) · ➡️ [Bölüm 3](03_Zafiyeti_Tespit_Etmek.md)
