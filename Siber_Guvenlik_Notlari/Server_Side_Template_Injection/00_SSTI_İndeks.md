@@ -28,6 +28,7 @@ tags:
 
 | Bölüm | Not | İçerik |
 |---|---|---|
+| 1 | [Giriş](01_SSTI_Giri%C5%9F.md) | SSTI nedir, şablon motorları, etkileri, temel kavramlar (template expression, payload, sandbox) |
 
 ## İlgili Notlar
 - Injection kategorisi: [OWASP A05 Injection](../OWASP_Top_10/06_A05_Injection.md)
