@@ -172,4 +172,4 @@ SSTI zafiyetleri, kullanıcı girdisinin sunucu tarafında bir şablona dahil ed
 > - **Aynı sözdizimini birden çok motor kullanır:** Örneğin `${7*7}` Python'daki Mako'da da 49 verir. Bu yüzden tek payload'a göre karar verme, birkaçını birlikte dene.
 
 ---
-> 📚 [İndeks](00_SSTI_%C4%B0ndeks.md) · ⬅️ [Bölüm 1](01_SSTI_Giri%C5%9F.md)
+> 📚 [İndeks](00_SSTI_%C4%B0ndeks.md) · ⬅️ [Bölüm 1](01_SSTI_Giri%C5%9F.md) · ➡️ [Bölüm 3](03_SSTI_S%C3%B6m%C3%BCr%C3%BC.md)

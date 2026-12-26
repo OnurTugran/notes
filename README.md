@@ -174,6 +174,7 @@ Obsidian notlarım: otomatik eşitlenen kişisel bilgi tabanı. Aşağıdaki lis
 
 - [Bölüm 1 - Giriş](Siber_Guvenlik_Notlari/Server_Side_Template_Injection/01_SSTI_Giri%C5%9F.md)
 - [Bölüm 2 - Zafiyetin Tespiti ve Tanımlanması](Siber_Guvenlik_Notlari/Server_Side_Template_Injection/02_SSTI_Tespit_ve_Tan%C4%B1mlama.md)
+- [Bölüm 3 - Zafiyetin Sömürülmesi](Siber_Guvenlik_Notlari/Server_Side_Template_Injection/03_SSTI_S%C3%B6m%C3%BCr%C3%BC.md)
 
 ### [OWASP Top 10 (2025)](Siber_Guvenlik_Notlari/OWASP_Top_10/00_OWASP_Top_10_Indeks.md)
 
