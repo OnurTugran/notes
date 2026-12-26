@@ -1,0 +1,36 @@
+---
+title: "Server-Side Template Injection (SSTI) (İndeks)"
+ana-not: "[[Siber_Güvenlik_Ana_Sayfa]]"
+tarih: 2026-12-26
+aliases:
+  - SSTI
+  - Server-Side Template Injection
+  - Sunucu Taraflı Şablon Enjeksiyonu
+tags:
+  - siber-guvenlik
+  - web
+  - ssti
+  - moc
+---
+
+# Server-Side Template Injection (SSTI)
+
+> 📚 [Ana Sayfa](../Siber_G%C3%BCvenlik_Ana_Sayfa.md)
+
+> [!NOTE]
+> **Bu klasör**
+> Server-Side Template Injection (SSTI) dersi notları. Bölümler geldikçe eklenir.
+> Kaynak: [Siber Vatan Atölye](https://atolye.sibervatan.org/trainings/server-side-template-injection-ssti)
+
+> [!WARNING]
+> **Yasal uyarı**
+> Yalnızca izinli hedeflerde ve kendi lab ortamında dene.
+
+| Bölüm | Not | İçerik |
+|---|---|---|
+
+## İlgili Notlar
+- Injection kategorisi: [OWASP A05 Injection](../OWASP_Top_10/06_A05_Injection.md)
+- Sunucuda komut çalıştırma: [Command Injection](../Command_Injection/00_Command_Injection_%C4%B0ndeks.md)
+- Tarayıcı tarafındaki enjeksiyon: [Cross-Site Scripting (XSS)](../XSS/00_XSS_%C4%B0ndeks.md)
+- İstekleri yakalayıp değiştirmek: [Burp Suite - Repeater](../Burp_Suite/07_Repeater.md)
