@@ -31,6 +31,7 @@ tags:
 | 1 | [Giriş](01_SSTI_Giri%C5%9F.md) | SSTI nedir, şablon motorları, etkileri, temel kavramlar (template expression, payload, sandbox) |
 | 2 | [Zafiyetin Tespiti ve Tanımlanması](02_SSTI_Tespit_ve_Tan%C4%B1mlama.md) | `{{7*7}}` ile tespit, olası yanıtlar, şablon motorunu tanımlama akışı ve payload tablosu, SSTI aranacak yerler |
 | 3 | [Zafiyetin Sömürülmesi](03_SSTI_S%C3%B6m%C3%BCr%C3%BC.md) | Bağlamı inceleme, `config` ve `SECRET_KEY` okuma, metot çağırma, sandbox'tan kaçış ve dosya okuma |
+| 4 | [Uzaktan Kod Çalıştırmaya (RCE) Yükseltme](04_SSTI_RCE.md) | Jinja2, Twig, Freemarker, Razor ve Pug ile komut çalıştırma, SSTI üzerinden reverse shell alma |
 
 ## İlgili Notlar
 - Injection kategorisi: [OWASP A05 Injection](../OWASP_Top_10/06_A05_Injection.md)

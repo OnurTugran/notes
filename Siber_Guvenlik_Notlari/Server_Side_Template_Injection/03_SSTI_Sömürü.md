@@ -159,4 +159,4 @@ Okunacak dosya, `open()` içindeki yol değiştirilerek seçilir. Örneğin uygu
 > - **Savunma tarafı:** Asıl çözüm kullanıcı girdisini şablon metnine eklememek, şablona değişken olarak vermektir ([Bölüm 1](01_SSTI_Giri%C5%9F.md)). `SandboxedEnvironment` ek bir katmandır, tek başına çözüm sayılmaz. Uygulamayı düşük yetkili bir kullanıcıyla çalıştırmak da okunabilecek dosyaları sınırlar.
 
 ---
-> 📚 [İndeks](00_SSTI_%C4%B0ndeks.md) · ⬅️ [Bölüm 2](02_SSTI_Tespit_ve_Tan%C4%B1mlama.md)
+> 📚 [İndeks](00_SSTI_%C4%B0ndeks.md) · ⬅️ [Bölüm 2](02_SSTI_Tespit_ve_Tan%C4%B1mlama.md) · ➡️ [Bölüm 4](04_SSTI_RCE.md)
